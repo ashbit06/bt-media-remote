@@ -16,11 +16,13 @@
  */
 
 #include <HijelHID_BLEKeyboard.h>
+#include <Preferences.h>
 #include <string.h>
 #include <cstdio>
 
 /** bluetooth keyboard with its name, manufacturer, and battery level. */
 HijelHID_BLEKeyboard keyboard("bt-remote", "group 4", 100);
+Preferences prefs;
 
 /** pin numbers, buttons read HIGH when pressed. */
 enum {
@@ -37,6 +39,14 @@ enum {
 
 /** extra variable for detecting the moment when we are connected. */
 int connected = 0;
+
+/**
+ * @name button mappings for profile 1
+ * 
+ * @{
+ */
+uint16_t button1[2], button2[2], button3[2], button4[2], button5[2];
+/** @} */
 
 /**
  * @name current button states
@@ -111,7 +121,23 @@ void setup() {
   // initialize serial, disable when not connected to usb
   // otherwise it gets stuck here
   Serial.begin(115200);
-  while (!Serial) {}
+  // while (!Serial) {}
+
+  // initialize preferences
+  prefs.begin("bt-remote");
+
+  uint16_t = prefs.
+
+  button01 = {static_cast<uint16_t> prefs.getInt("button01", MEDIA_PLAY_PAUSE),
+              static_cast<uint16_t> prefs.getInt("button11", KEY_RETURN)};
+  button02 = {static_cast<uint16_t> prefs.getInt("button02", MEDIA_NEXT_TRACK),
+              static_cast<uint16_t> prefs.getInt("button12", KEY_RIGHT)};
+  button03 = {static_cast<uint16_t> prefs.getInt("button03", MEDIA_PREV_TRACK),
+              static_cast<uint16_t> prefs.getInt("button13", KEY_LEFT)};
+  button04 = {static_cast<uint16_t> prefs.getInt("button04", MEDIA_VOLUME_UP),
+              static_cast<uint16_t> prefs.getInt("button14", KEY_UP)};
+  button05 = {static_cast<uint16_t> prefs.getInt("button05", MEDIA_VOLUME_DOWN),
+              static_cast<uint16_t> prefs.getInt("button15", KEY_DOWN)};
 
   // initialize pins
   pinMode(PLAY_PAUSE, INPUT_PULLDOWN);
