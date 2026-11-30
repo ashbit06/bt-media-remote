@@ -22,6 +22,8 @@
 
 /** bluetooth keyboard with its name, manufacturer, and battery level. */
 HijelHID_BLEKeyboard keyboard("bt-remote", "group 4", 100);
+
+/** preferences, storing the button configs*/
 Preferences prefs;
 
 /** pin numbers, buttons read HIGH when pressed. */
@@ -126,16 +128,16 @@ void setup() {
   // initialize preferences
   prefs.begin("bt-remote");
 
-  button1 = {static_cast<uint16_t> prefs.getInt("button01", MEDIA_PLAY_PAUSE),
-              static_cast<uint16_t> prefs.getInt("button11", KEY_RETURN)};
-  button2 = {static_cast<uint16_t> prefs.getInt("button02", MEDIA_NEXT_TRACK),
-              static_cast<uint16_t> prefs.getInt("button12", KEY_RIGHT)};
-  button3 = {static_cast<uint16_t> prefs.getInt("button03", MEDIA_PREV_TRACK),
-              static_cast<uint16_t> prefs.getInt("button13", KEY_LEFT)};
-  button4 = {static_cast<uint16_t> prefs.getInt("button04", MEDIA_VOLUME_UP),
-              static_cast<uint16_t> prefs.getInt("button14", KEY_UP)};
-  button5 = {static_cast<uint16_t> prefs.getInt("button05", MEDIA_VOLUME_DOWN),
-              static_cast<uint16_t> prefs.getInt("button15", KEY_DOWN)};
+  button1[0] = static_cast<uint16_t>(prefs.getInt("button01", MEDIA_PLAY_PAUSE));
+  button2[0] = static_cast<uint16_t>(prefs.getInt("button02", MEDIA_NEXT_TRACK));
+  button3[0] = static_cast<uint16_t>(prefs.getInt("button03", MEDIA_PREV_TRACK));
+  button4[0] = static_cast<uint16_t>(prefs.getInt("button04", MEDIA_VOLUME_UP));
+  button5[0] = static_cast<uint16_t>(prefs.getInt("button05", MEDIA_VOLUME_DOWN));
+  button1[1] = static_cast<uint16_t>(prefs.getInt("button11", KEY_RETURN));
+  button2[1] = static_cast<uint16_t>(prefs.getInt("button12", KEY_RIGHT));
+  button3[1] = static_cast<uint16_t>(prefs.getInt("button13", KEY_LEFT));
+  button4[1] = static_cast<uint16_t>(prefs.getInt("button14", KEY_UP));
+  button5[1] = static_cast<uint16_t>(prefs.getInt("button15", KEY_DOWN));
 
   // initialize pins
   pinMode(PLAY_PAUSE, INPUT_PULLDOWN);
@@ -179,7 +181,10 @@ void loop() {
   updateButtonHeld(volumeDownButton, volumeDownButtonLast, now,
                    volumeDownButtonPressedAt, volumeDownButtonHeld);
 
-  if (keyboard.isConnected()) {
+
+  if (usbConnected) {
+
+  } else if (keyboard.isConnected()) {
     // just connected
     if (!connected) {
       Serial.println("connected to device");
