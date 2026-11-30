@@ -126,17 +126,15 @@ void setup() {
   // initialize preferences
   prefs.begin("bt-remote");
 
-  uint16_t = prefs.
-
-  button01 = {static_cast<uint16_t> prefs.getInt("button01", MEDIA_PLAY_PAUSE),
+  button1 = {static_cast<uint16_t> prefs.getInt("button01", MEDIA_PLAY_PAUSE),
               static_cast<uint16_t> prefs.getInt("button11", KEY_RETURN)};
-  button02 = {static_cast<uint16_t> prefs.getInt("button02", MEDIA_NEXT_TRACK),
+  button2 = {static_cast<uint16_t> prefs.getInt("button02", MEDIA_NEXT_TRACK),
               static_cast<uint16_t> prefs.getInt("button12", KEY_RIGHT)};
-  button03 = {static_cast<uint16_t> prefs.getInt("button03", MEDIA_PREV_TRACK),
+  button3 = {static_cast<uint16_t> prefs.getInt("button03", MEDIA_PREV_TRACK),
               static_cast<uint16_t> prefs.getInt("button13", KEY_LEFT)};
-  button04 = {static_cast<uint16_t> prefs.getInt("button04", MEDIA_VOLUME_UP),
+  button4 = {static_cast<uint16_t> prefs.getInt("button04", MEDIA_VOLUME_UP),
               static_cast<uint16_t> prefs.getInt("button14", KEY_UP)};
-  button05 = {static_cast<uint16_t> prefs.getInt("button05", MEDIA_VOLUME_DOWN),
+  button5 = {static_cast<uint16_t> prefs.getInt("button05", MEDIA_VOLUME_DOWN),
               static_cast<uint16_t> prefs.getInt("button15", KEY_DOWN)};
 
   // initialize pins
