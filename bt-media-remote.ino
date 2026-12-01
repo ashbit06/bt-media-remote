@@ -12,7 +12,8 @@
  * led colors:
  * - green = starting up
  * - blinking blue = looking for a device
- * - white = connected
+ * - white = connected to bluetooth
+ * - yellow = connected to web app
  */
 
 #include <HijelHID_BLEKeyboard.h>
@@ -206,6 +207,8 @@ void loop() {
 
 
   if (Serial.available()) {
+    writeRGB(255, 255, 0);
+
     String command = Serial.readStringUntil('\n');
     command.trim();
 
