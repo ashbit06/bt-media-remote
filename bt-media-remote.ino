@@ -48,8 +48,9 @@ int connected = 0;
 int modeSwitch = 0;
 
 /**
- * @name button mappings for profile 1
+ * @name button mappings
  * 
+ * stored as {profile1, profile2} for easy switching
  * @{
  */
 uint16_t button1[2], button2[2], button3[2], button4[2], button5[2];
@@ -61,8 +62,7 @@ uint16_t button1[2], button2[2], button3[2], button4[2], button5[2];
  * keep track of what buttons are currently held.
  * @{
  */
-int playPauseButton, skipForwardButton, skipBackwardButton, volumeUpButton,
-    volumeDownButton = 0;
+int button1State, button2State, button3State, button4State, button5State = 0;
 /** @} */
 
 /**
@@ -71,8 +71,7 @@ int playPauseButton, skipForwardButton, skipBackwardButton, volumeUpButton,
  * keep track of what buttons were pressed in the previous loop.
  * @{
  */
-int playPauseButtonLast, skipForwardButtonLast, skipBackwardButtonLast,
-    volumeUpButtonLast, volumeDownButtonLast = 0;
+int button1LastState, button2LastState, button3LastState, button4LastState, button5LastState = 0;
 /** @} */
 
 /**
@@ -81,8 +80,7 @@ int playPauseButtonLast, skipForwardButtonLast, skipBackwardButtonLast,
  * how long each button has been held in milliseconds.
  * @{
  */
-uint32_t playPauseButtonHeld, skipForwardButtonHeld, skipBackwardButtonHeld,
-    volumeUpButtonHeld, volumeDownButtonHeld = 0;
+uint32_t button1Held, button2Held, button3Held, button4Held, button5Held = 0;
 /** @} */
 
 /**
@@ -91,9 +89,7 @@ uint32_t playPauseButtonHeld, skipForwardButtonHeld, skipBackwardButtonHeld,
  * when each button was pressed.
  * @{
  */
-uint32_t playPauseButtonPressedAt, skipForwardButtonPressedAt,
-    skipBackwardButtonPressedAt, volumeUpButtonPressedAt,
-    volumeDownButtonPressedAt = 0;
+uint32_t button1PressedAt, button2PressedAt, button3PressedAt, button4PressedAt, button5PressedAt = 0;
 /** @} */
 
 /** set the led color. */
@@ -136,7 +132,10 @@ int setButtonPref(String name, uint16_t keyCode) {
     case 3: button3[b] = keyCode; break;
     case 4: button4[b] = keyCode; break;
     case 5: button5[b] = keyCode; break;
+    default: ret = -1;
   }
+
+  return ret;
 }
 
 /** start serial, the pins, and bluetooth. */
@@ -185,25 +184,26 @@ void setup() {
 
 /** read the buttons and send keys, or look for a device. */
 void loop() {
-  playPauseButton = digitalRead(PLAY_PAUSE);
-  skipForwardButton = digitalRead(SKIP_FORWARD);
-  skipBackwardButton = digitalRead(SKIP_BACKWARD);
-  volumeUpButton = digitalRead(VOLUME_UP);
-  volumeDownButton = digitalRead(VOLUME_DOWN);
+  uint32_t now = millis();
+
+  button1State = digitalRead(PLAY_PAUSE);
+  button2State = digitalRead(SKIP_FORWARD);
+  button3State = digitalRead(SKIP_BACKWARD);
+  button4State = digitalRead(VOLUME_UP);
+  button5State = digitalRead(VOLUME_DOWN);
   modeSwitch = digitalRead(MODE_SWITCH);
 
   // update how long each button has been held
-  uint32_t now = millis();
-  updateButtonHeld(playPauseButton, playPauseButtonLast, now,
-                   playPauseButtonPressedAt, playPauseButtonHeld);
-  updateButtonHeld(skipForwardButton, skipForwardButtonLast, now,
-                   skipForwardButtonPressedAt, skipForwardButtonHeld);
-  updateButtonHeld(skipBackwardButton, skipBackwardButtonLast, now,
-                   skipBackwardButtonPressedAt, skipBackwardButtonHeld);
-  updateButtonHeld(volumeUpButton, volumeUpButtonLast, now,
-                   volumeUpButtonPressedAt, volumeUpButtonHeld);
-  updateButtonHeld(volumeDownButton, volumeDownButtonLast, now,
-                   volumeDownButtonPressedAt, volumeDownButtonHeld);
+  updateButtonHeld(button1State, button1LastState, now,
+                   button1PressedAt, button1Held);
+  updateButtonHeld(button2State, button2LastState, now,
+                   button2PressedAt, button2Held);
+  updateButtonHeld(button3State, button3LastState, now,
+                   button3PressedAt, button3Held);
+  updateButtonHeld(button4State, button4LastState, now,
+                   button4PressedAt, button4Held);
+  updateButtonHeld(button5State, button5LastState, now,
+                   button5PressedAt, button5Held);
 
 
   if (Serial.available()) {
@@ -246,43 +246,43 @@ void loop() {
 
     // print button states for debugging
     char buffer[10];
-    snprintf(buffer, sizeof(buffer), "%d %d %d %d %d", playPauseButton,
-             skipBackwardButton, skipForwardButton, volumeUpButton,
-             volumeDownButton);
-    Serial.println("P < > + -");
+    snprintf(buffer, sizeof(buffer), "%d %d %d %d %d", button1State,
+             button3State, button2State, button4State,
+             button5State);
+    Serial.println("1 2 3 4 5");
     Serial.println(buffer);
 
     // pairing -- only play & volume up buttons pressed for 5 seconds
     // everything else -- tap once, if held longer than 750ms keep tapping
-    if (playPauseButton && volumeUpButton && playPauseButtonHeld > 5000 &&
-        volumeUpButtonHeld > 5000 &&
-        !(skipForwardButton || skipBackwardButton || volumeDownButton)) {
+    if (button1State && button4State && button1Held > 5000 &&
+        button4Held > 5000 &&
+        !(button2State || button3State || button5State)) {
       Serial.println("start pairing mode");
       keyboard.clearBonds();
-    } else if (playPauseButton) {  // play/pause
-      if (playPauseButtonHeld == 0)
+    } else if (button1State) {  // play/pause
+      if (button1Held == 0)
         keyboard.tap(button1[modeSwitch]);
-      else if (playPauseButtonHeld > 1000)
+      else if (button1Held > 1000)
         keyboard.tap(button1[modeSwitch], 0, 500);
-    } else if (skipForwardButton) {  // skip forward
-      if (skipForwardButtonHeld == 0)
+    } else if (button2State) {  // skip forward
+      if (button2Held == 0)
         keyboard.tap(button2[modeSwitch]);
-      else if (skipForwardButtonHeld > 1000)
+      else if (button2Held > 1000)
         keyboard.tap(button2[modeSwitch], 0, 500);
-    } else if (skipBackwardButton) {  // skip backward
-      if (skipBackwardButtonHeld == 0)
+    } else if (button3State) {  // skip backward
+      if (button3Held == 0)
         keyboard.tap(button3[modeSwitch]);
-      else if (skipBackwardButtonHeld > 1000)
+      else if (button3Held > 1000)
         keyboard.tap(button3[modeSwitch], 0, 500);
-    } else if (volumeUpButton) {  // volume up
-      if (volumeUpButtonHeld == 0)
+    } else if (button4State) {  // volume up
+      if (button4Held == 0)
         keyboard.tap(button4[modeSwitch]);
-      else if (volumeUpButtonHeld > 250)
+      else if (button4Held > 250)
         keyboard.tap(button4[modeSwitch], 0, 200);
-    } else if (volumeDownButton) {  // volume down
-      if (volumeDownButtonHeld == 0)
+    } else if (button5State) {  // volume down
+      if (button5Held == 0)
         keyboard.tap(button5[modeSwitch]);
-      else if (volumeDownButtonHeld > 250)
+      else if (button5Held > 250)
         keyboard.tap(button5[modeSwitch], 0, 200);
     }
 
@@ -308,11 +308,11 @@ void loop() {
   }
 
   // remember button states for the next loop
-  playPauseButtonLast = playPauseButton;
-  skipForwardButtonLast = skipForwardButton;
-  skipBackwardButtonLast = skipBackwardButton;
-  volumeUpButtonLast = volumeUpButton;
-  volumeDownButtonLast = volumeDownButton;
+  button1LastState = button1State;
+  button2LastState = button2State;
+  button3LastState = button3State;
+  button4LastState = button4State;
+  button5LastState = button5State;
 
   keyboard.releaseAll();
 }
