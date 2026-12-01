@@ -21,5 +21,7 @@ a small device to control media playback over bluetooth
   - bms
   - usbc charging
 - 3d printed housing probably
+- customizable button profiles; use a switch
+  - usb serial, store with [Preferences library](https://github.com/vshymanskyy/Preferences)
 
 <!-- [arduino api docs](https://docs.arduino.cc/learn/programming/reference/) -->

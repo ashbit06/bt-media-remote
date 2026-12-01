@@ -114,30 +114,37 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 <div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
 <p>a small device to control media playback over bluetooth</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
-features to add</h1>
+features</h1>
 <ul>
+<li>bluetooth conectivity (esp32)<ul>
+<li>uses the <a href="https://github.com/HijelHub/HijelHID_BLEKeyboard">HijelHID_BLEKeyboard library</a></li>
+</ul>
+</li>
 <li>controls<ul>
 <li>play/pause</li>
 <li>skip forward</li>
 <li>skip backward</li>
 <li>volume up</li>
 <li>volume down</li>
-<li>pairing mode (probably some combination of buttons)</li>
+<li>pairing mode (hold play/pause and vol up for 5 seconds)</li>
 </ul>
 </li>
-<li>use the built-in rgb led for status</li>
-<li>bluetooth conectivity (esp32)<ul>
-<li>uses the <a href="https://github.com/HijelHub/HijelHID_BLEKeyboard">HijelHID_BLEKeyboard library</a></li>
 </ul>
-</li>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+future features</h1>
+<ul>
+<li>rgb led from button pcb for status</li>
 <li>battery<ul>
 <li>bms</li>
 <li>usbc charging</li>
 </ul>
 </li>
 <li>3d printed housing probably</li>
+<li>customizable button profiles; use a switch<ul>
+<li>usb serial, store with <a href="https://github.com/vshymanskyy/Preferences">Preferences library</a> </li>
 </ul>
-<p><a href="https://docs.arduino.cc/learn/programming/reference/">arduino api docs</a> </p>
+</li>
+</ul>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
