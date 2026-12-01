@@ -161,7 +161,9 @@ Variables</h2></td></tr>
 <tr class="memdesc:a9709aefe4930807392898aecb0cb8a79"><td class="mdescLeft">&#160;</td><td class="mdescRight">extra variable for detecting the moment when we are connected.  <br /></td></tr>
 <tr class="memitem:afd6a133642d784682fb4eb4c33ca2bd8" id="r_afd6a133642d784682fb4eb4c33ca2bd8"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#afd6a133642d784682fb4eb4c33ca2bd8">modeSwitch</a> = 0</td></tr>
 <tr class="memdesc:afd6a133642d784682fb4eb4c33ca2bd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">current state of the mode switch  <br /></td></tr>
-<tr id="var-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">button mappings for profile 1</div></td></tr>
+<tr id="var-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">button mappings</div></td></tr>
+<tr><td colspan="2" class="ititle"><div class="groupText"><p>stored as {profile1, profile2} for easy switching </p>
+</div></td></tr>
 <tr class="memitem:a39ba4e63b69ebe6df52d974c03d4fba3" id="r_a39ba4e63b69ebe6df52d974c03d4fba3"><td class="memItemLeft"><a id="a39ba4e63b69ebe6df52d974c03d4fba3" name="a39ba4e63b69ebe6df52d974c03d4fba3"></a>
 uint16_t&#160;</td><td class="memItemRight"><b>button1</b> [2]</td></tr>
 <tr class="memitem:a36aef635869065b67432debd0d71df0f" id="r_a36aef635869065b67432debd0d71df0f"><td class="memItemLeft"><a id="a36aef635869065b67432debd0d71df0f" name="a36aef635869065b67432debd0d71df0f"></a>
@@ -175,55 +177,55 @@ uint16_t&#160;</td><td class="memItemRight"><b>button5</b> [2]</td></tr>
 <tr id="var-members-1" class="groupHeader"><td colspan="2"><div class="groupHeader">current button states</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>keep track of what buttons are currently held. </p>
 </div></td></tr>
-<tr class="memitem:aef8b967d7da0df22ef3950845526d6c1" id="r_aef8b967d7da0df22ef3950845526d6c1"><td class="memItemLeft"><a id="aef8b967d7da0df22ef3950845526d6c1" name="aef8b967d7da0df22ef3950845526d6c1"></a>
-int&#160;</td><td class="memItemRight"><b>playPauseButton</b></td></tr>
-<tr class="memitem:a042dc9ad38ed225b14c2dfe239b4eee7" id="r_a042dc9ad38ed225b14c2dfe239b4eee7"><td class="memItemLeft"><a id="a042dc9ad38ed225b14c2dfe239b4eee7" name="a042dc9ad38ed225b14c2dfe239b4eee7"></a>
-int&#160;</td><td class="memItemRight"><b>skipForwardButton</b></td></tr>
-<tr class="memitem:a7339287eacb8c2f5b7055eda652742cd" id="r_a7339287eacb8c2f5b7055eda652742cd"><td class="memItemLeft"><a id="a7339287eacb8c2f5b7055eda652742cd" name="a7339287eacb8c2f5b7055eda652742cd"></a>
-int&#160;</td><td class="memItemRight"><b>skipBackwardButton</b></td></tr>
-<tr class="memitem:a54dfeb127c9b163166e849862aaba396" id="r_a54dfeb127c9b163166e849862aaba396"><td class="memItemLeft"><a id="a54dfeb127c9b163166e849862aaba396" name="a54dfeb127c9b163166e849862aaba396"></a>
-int&#160;</td><td class="memItemRight"><b>volumeUpButton</b></td></tr>
-<tr class="memitem:acd99a9ba0a9e6d998427e8984a8d9c0a" id="r_acd99a9ba0a9e6d998427e8984a8d9c0a"><td class="memItemLeft"><a id="acd99a9ba0a9e6d998427e8984a8d9c0a" name="acd99a9ba0a9e6d998427e8984a8d9c0a"></a>
-int&#160;</td><td class="memItemRight"><b>volumeDownButton</b> = 0</td></tr>
+<tr class="memitem:a16d1cad39851398ee298e263b7f79c79" id="r_a16d1cad39851398ee298e263b7f79c79"><td class="memItemLeft"><a id="a16d1cad39851398ee298e263b7f79c79" name="a16d1cad39851398ee298e263b7f79c79"></a>
+int&#160;</td><td class="memItemRight"><b>button1State</b></td></tr>
+<tr class="memitem:aa0dc9a406e5340f994237c052b6b7b85" id="r_aa0dc9a406e5340f994237c052b6b7b85"><td class="memItemLeft"><a id="aa0dc9a406e5340f994237c052b6b7b85" name="aa0dc9a406e5340f994237c052b6b7b85"></a>
+int&#160;</td><td class="memItemRight"><b>button2State</b></td></tr>
+<tr class="memitem:ad0d11dcded679c7c1dc914dbdec6c921" id="r_ad0d11dcded679c7c1dc914dbdec6c921"><td class="memItemLeft"><a id="ad0d11dcded679c7c1dc914dbdec6c921" name="ad0d11dcded679c7c1dc914dbdec6c921"></a>
+int&#160;</td><td class="memItemRight"><b>button3State</b></td></tr>
+<tr class="memitem:a4c4f1db52acd2b93a3c7f44cf47545f3" id="r_a4c4f1db52acd2b93a3c7f44cf47545f3"><td class="memItemLeft"><a id="a4c4f1db52acd2b93a3c7f44cf47545f3" name="a4c4f1db52acd2b93a3c7f44cf47545f3"></a>
+int&#160;</td><td class="memItemRight"><b>button4State</b></td></tr>
+<tr class="memitem:aa6b386b65d3b77313c1e205d30578c3b" id="r_aa6b386b65d3b77313c1e205d30578c3b"><td class="memItemLeft"><a id="aa6b386b65d3b77313c1e205d30578c3b" name="aa6b386b65d3b77313c1e205d30578c3b"></a>
+int&#160;</td><td class="memItemRight"><b>button5State</b> = 0</td></tr>
 <tr id="var-members-2" class="groupHeader"><td colspan="2"><div class="groupHeader">previous button states</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>keep track of what buttons were pressed in the previous loop. </p>
 </div></td></tr>
-<tr class="memitem:a5677a1164f37b0833d2ab2d8a9016e35" id="r_a5677a1164f37b0833d2ab2d8a9016e35"><td class="memItemLeft"><a id="a5677a1164f37b0833d2ab2d8a9016e35" name="a5677a1164f37b0833d2ab2d8a9016e35"></a>
-int&#160;</td><td class="memItemRight"><b>playPauseButtonLast</b></td></tr>
-<tr class="memitem:ac2990c154b5483c240ce94bc4b8949ad" id="r_ac2990c154b5483c240ce94bc4b8949ad"><td class="memItemLeft"><a id="ac2990c154b5483c240ce94bc4b8949ad" name="ac2990c154b5483c240ce94bc4b8949ad"></a>
-int&#160;</td><td class="memItemRight"><b>skipForwardButtonLast</b></td></tr>
-<tr class="memitem:afff3bb3b4eb28f0c75bd608666ccca7e" id="r_afff3bb3b4eb28f0c75bd608666ccca7e"><td class="memItemLeft"><a id="afff3bb3b4eb28f0c75bd608666ccca7e" name="afff3bb3b4eb28f0c75bd608666ccca7e"></a>
-int&#160;</td><td class="memItemRight"><b>skipBackwardButtonLast</b></td></tr>
-<tr class="memitem:a80e3420f7b66d91a91a19ee0b81af8a7" id="r_a80e3420f7b66d91a91a19ee0b81af8a7"><td class="memItemLeft"><a id="a80e3420f7b66d91a91a19ee0b81af8a7" name="a80e3420f7b66d91a91a19ee0b81af8a7"></a>
-int&#160;</td><td class="memItemRight"><b>volumeUpButtonLast</b></td></tr>
-<tr class="memitem:a5f9750d39e6b488f1039bfd7b0410693" id="r_a5f9750d39e6b488f1039bfd7b0410693"><td class="memItemLeft"><a id="a5f9750d39e6b488f1039bfd7b0410693" name="a5f9750d39e6b488f1039bfd7b0410693"></a>
-int&#160;</td><td class="memItemRight"><b>volumeDownButtonLast</b> = 0</td></tr>
+<tr class="memitem:a5032aff613e263d4ae5de193c0268fd8" id="r_a5032aff613e263d4ae5de193c0268fd8"><td class="memItemLeft"><a id="a5032aff613e263d4ae5de193c0268fd8" name="a5032aff613e263d4ae5de193c0268fd8"></a>
+int&#160;</td><td class="memItemRight"><b>button1LastState</b></td></tr>
+<tr class="memitem:a7ab6564b89fe807f4b55dfcedfcea570" id="r_a7ab6564b89fe807f4b55dfcedfcea570"><td class="memItemLeft"><a id="a7ab6564b89fe807f4b55dfcedfcea570" name="a7ab6564b89fe807f4b55dfcedfcea570"></a>
+int&#160;</td><td class="memItemRight"><b>button2LastState</b></td></tr>
+<tr class="memitem:a772c48801ddf5d906baa88a1e7abddaf" id="r_a772c48801ddf5d906baa88a1e7abddaf"><td class="memItemLeft"><a id="a772c48801ddf5d906baa88a1e7abddaf" name="a772c48801ddf5d906baa88a1e7abddaf"></a>
+int&#160;</td><td class="memItemRight"><b>button3LastState</b></td></tr>
+<tr class="memitem:a65bfe1c4a7de962ac36b0597f638df1d" id="r_a65bfe1c4a7de962ac36b0597f638df1d"><td class="memItemLeft"><a id="a65bfe1c4a7de962ac36b0597f638df1d" name="a65bfe1c4a7de962ac36b0597f638df1d"></a>
+int&#160;</td><td class="memItemRight"><b>button4LastState</b></td></tr>
+<tr class="memitem:ade749fb0b8a27ce98c0aeebd1f7e70b2" id="r_ade749fb0b8a27ce98c0aeebd1f7e70b2"><td class="memItemLeft"><a id="ade749fb0b8a27ce98c0aeebd1f7e70b2" name="ade749fb0b8a27ce98c0aeebd1f7e70b2"></a>
+int&#160;</td><td class="memItemRight"><b>button5LastState</b> = 0</td></tr>
 <tr id="var-members-3" class="groupHeader"><td colspan="2"><div class="groupHeader">held times</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>how long each button has been held in milliseconds. </p>
 </div></td></tr>
-<tr class="memitem:ad131d97020b1b94322027196b2d254a5" id="r_ad131d97020b1b94322027196b2d254a5"><td class="memItemLeft"><a id="ad131d97020b1b94322027196b2d254a5" name="ad131d97020b1b94322027196b2d254a5"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>playPauseButtonHeld</b></td></tr>
-<tr class="memitem:af986bd0f116afefe34d1f6b0f41cc557" id="r_af986bd0f116afefe34d1f6b0f41cc557"><td class="memItemLeft"><a id="af986bd0f116afefe34d1f6b0f41cc557" name="af986bd0f116afefe34d1f6b0f41cc557"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>skipForwardButtonHeld</b></td></tr>
-<tr class="memitem:a7b4d11af14fccfb7a11b2616ea853490" id="r_a7b4d11af14fccfb7a11b2616ea853490"><td class="memItemLeft"><a id="a7b4d11af14fccfb7a11b2616ea853490" name="a7b4d11af14fccfb7a11b2616ea853490"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>skipBackwardButtonHeld</b></td></tr>
-<tr class="memitem:a31f350734b78de8dd960966eb3edd13a" id="r_a31f350734b78de8dd960966eb3edd13a"><td class="memItemLeft"><a id="a31f350734b78de8dd960966eb3edd13a" name="a31f350734b78de8dd960966eb3edd13a"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>volumeUpButtonHeld</b></td></tr>
-<tr class="memitem:a9a17218c9a4f56d6f43ae9288fbd53f8" id="r_a9a17218c9a4f56d6f43ae9288fbd53f8"><td class="memItemLeft"><a id="a9a17218c9a4f56d6f43ae9288fbd53f8" name="a9a17218c9a4f56d6f43ae9288fbd53f8"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>volumeDownButtonHeld</b> = 0</td></tr>
+<tr class="memitem:a9760e1ad7822a1b18e956d1474ff4799" id="r_a9760e1ad7822a1b18e956d1474ff4799"><td class="memItemLeft"><a id="a9760e1ad7822a1b18e956d1474ff4799" name="a9760e1ad7822a1b18e956d1474ff4799"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button1Held</b></td></tr>
+<tr class="memitem:ab555e4928b753e3fd3298eb5db2e075e" id="r_ab555e4928b753e3fd3298eb5db2e075e"><td class="memItemLeft"><a id="ab555e4928b753e3fd3298eb5db2e075e" name="ab555e4928b753e3fd3298eb5db2e075e"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button2Held</b></td></tr>
+<tr class="memitem:a310eabd03f613bf1e214f3c1aafe3643" id="r_a310eabd03f613bf1e214f3c1aafe3643"><td class="memItemLeft"><a id="a310eabd03f613bf1e214f3c1aafe3643" name="a310eabd03f613bf1e214f3c1aafe3643"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button3Held</b></td></tr>
+<tr class="memitem:a67b590e2266d5a32d7bb5c9827bff795" id="r_a67b590e2266d5a32d7bb5c9827bff795"><td class="memItemLeft"><a id="a67b590e2266d5a32d7bb5c9827bff795" name="a67b590e2266d5a32d7bb5c9827bff795"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button4Held</b></td></tr>
+<tr class="memitem:a1266d0edaf23b63d8f7ec9f906269d4a" id="r_a1266d0edaf23b63d8f7ec9f906269d4a"><td class="memItemLeft"><a id="a1266d0edaf23b63d8f7ec9f906269d4a" name="a1266d0edaf23b63d8f7ec9f906269d4a"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button5Held</b> = 0</td></tr>
 <tr id="var-members-4" class="groupHeader"><td colspan="2"><div class="groupHeader">press times</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>when each button was pressed. </p>
 </div></td></tr>
-<tr class="memitem:a76ba4e55898304d22cb992c9cceacd82" id="r_a76ba4e55898304d22cb992c9cceacd82"><td class="memItemLeft"><a id="a76ba4e55898304d22cb992c9cceacd82" name="a76ba4e55898304d22cb992c9cceacd82"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>playPauseButtonPressedAt</b></td></tr>
-<tr class="memitem:a80a0e6c8ecdf57b067aa033120c40096" id="r_a80a0e6c8ecdf57b067aa033120c40096"><td class="memItemLeft"><a id="a80a0e6c8ecdf57b067aa033120c40096" name="a80a0e6c8ecdf57b067aa033120c40096"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>skipForwardButtonPressedAt</b></td></tr>
-<tr class="memitem:a03fe13a7b1d318a3e50aa8a659dfb453" id="r_a03fe13a7b1d318a3e50aa8a659dfb453"><td class="memItemLeft"><a id="a03fe13a7b1d318a3e50aa8a659dfb453" name="a03fe13a7b1d318a3e50aa8a659dfb453"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>skipBackwardButtonPressedAt</b></td></tr>
-<tr class="memitem:a3d29904f093722eb635c818273a3883c" id="r_a3d29904f093722eb635c818273a3883c"><td class="memItemLeft"><a id="a3d29904f093722eb635c818273a3883c" name="a3d29904f093722eb635c818273a3883c"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>volumeUpButtonPressedAt</b></td></tr>
-<tr class="memitem:a74b840ecce313c54faaa70d22bb2d16d" id="r_a74b840ecce313c54faaa70d22bb2d16d"><td class="memItemLeft"><a id="a74b840ecce313c54faaa70d22bb2d16d" name="a74b840ecce313c54faaa70d22bb2d16d"></a>
-uint32_t&#160;</td><td class="memItemRight"><b>volumeDownButtonPressedAt</b> = 0</td></tr>
+<tr class="memitem:ae16fb8741ce8b2e70f1076d99b1f2e69" id="r_ae16fb8741ce8b2e70f1076d99b1f2e69"><td class="memItemLeft"><a id="ae16fb8741ce8b2e70f1076d99b1f2e69" name="ae16fb8741ce8b2e70f1076d99b1f2e69"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button1PressedAt</b></td></tr>
+<tr class="memitem:a07a8d61abf7be13a895c3ed0aa71f026" id="r_a07a8d61abf7be13a895c3ed0aa71f026"><td class="memItemLeft"><a id="a07a8d61abf7be13a895c3ed0aa71f026" name="a07a8d61abf7be13a895c3ed0aa71f026"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button2PressedAt</b></td></tr>
+<tr class="memitem:af3b49062d741fb5e85193fb983036b9b" id="r_af3b49062d741fb5e85193fb983036b9b"><td class="memItemLeft"><a id="af3b49062d741fb5e85193fb983036b9b" name="af3b49062d741fb5e85193fb983036b9b"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button3PressedAt</b></td></tr>
+<tr class="memitem:a370b34a95d8d7d534d8cfe68ec7a2360" id="r_a370b34a95d8d7d534d8cfe68ec7a2360"><td class="memItemLeft"><a id="a370b34a95d8d7d534d8cfe68ec7a2360" name="a370b34a95d8d7d534d8cfe68ec7a2360"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button4PressedAt</b></td></tr>
+<tr class="memitem:ab600d45378e44395c9ffc701f3bdabcc" id="r_ab600d45378e44395c9ffc701f3bdabcc"><td class="memItemLeft"><a id="ab600d45378e44395c9ffc701f3bdabcc" name="ab600d45378e44395c9ffc701f3bdabcc"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>button5PressedAt</b> = 0</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>bluetooth media remote for the arduino nano esp32. </p>
