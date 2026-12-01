@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['media_20remote_0',['Bluetooth Media Remote',['../index.html',1,'']]]
+  ['prefs_0',['prefs',['../bt-media-remote_8ino.html#a77f70a9d88156f5f7dbdd99bfaaee64e',1,'bt-media-remote.ino']]]
 ];

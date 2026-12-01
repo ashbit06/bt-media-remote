@@ -25,7 +25,8 @@
 var NAVTREE =
 [
   [ "Bluetooth Media Remote", "index.html", [
-    [ "features to add", "index.html#autotoc_md1", null ],
+    [ "features", "index.html#autotoc_md1", null ],
+    [ "future features", "index.html#autotoc_md2", null ],
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ],
       [ "File Members", "globals.html", [

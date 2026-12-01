@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['loop_0',['loop',['../bt-media-remote_8ino.html#afe461d27b9c48d5921c00d521181f12f',1,'bt-media-remote.ino']]]
+  ['media_20remote_0',['Bluetooth Media Remote',['../index.html',1,'']]],
+  ['modeswitch_1',['modeSwitch',['../bt-media-remote_8ino.html#afd6a133642d784682fb4eb4c33ca2bd8',1,'bt-media-remote.ino']]]
 ];

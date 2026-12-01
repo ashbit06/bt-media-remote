@@ -33,6 +33,7 @@ enum {
   SKIP_BACKWARD = 4,
   VOLUME_UP = 5,
   VOLUME_DOWN = 6,
+  MODE_SWITCH = 7,
   BAT = A0,
   LED_R = A1,
   LED_G = A2,
@@ -41,6 +42,9 @@ enum {
 
 /** extra variable for detecting the moment when we are connected. */
 int connected = 0;
+
+/** current state of the mode switch */
+int modeSwitch = 0;
 
 /**
  * @name button mappings for profile 1
@@ -118,12 +122,27 @@ void updateButtonHeld(int button, int buttonLast, uint32_t now,
   }
 }
 
+int setButtonPref(String name, uint16_t keyCode) {
+  if (!name.startsWith("button")) return -1;
+
+  int ret = prefs.putInt(name.c_str(), keyCode);
+  int a = name.substring(7, 7).toInt();
+  int b = name.substring(6, 6).toInt();
+
+  switch (a) {
+    case 1: button1[b] = keyCode; break;
+    case 2: button2[b] = keyCode; break;
+    case 3: button3[b] = keyCode; break;
+    case 4: button4[b] = keyCode; break;
+    case 5: button5[b] = keyCode; break;
+  }
+}
+
 /** start serial, the pins, and bluetooth. */
 void setup() {
   // initialize serial, disable when not connected to usb
   // otherwise it gets stuck here
   Serial.begin(115200);
-  // while (!Serial) {}
 
   // initialize preferences
   prefs.begin("bt-remote");
@@ -139,12 +158,15 @@ void setup() {
   button4[1] = static_cast<uint16_t>(prefs.getInt("button14", KEY_UP));
   button5[1] = static_cast<uint16_t>(prefs.getInt("button15", KEY_DOWN));
 
+  Serial.println("prefs ready");
+
   // initialize pins
   pinMode(PLAY_PAUSE, INPUT_PULLDOWN);
   pinMode(SKIP_FORWARD, INPUT_PULLDOWN);
   pinMode(SKIP_BACKWARD, INPUT_PULLDOWN);
   pinMode(VOLUME_UP, INPUT_PULLDOWN);
   pinMode(VOLUME_DOWN, INPUT_PULLDOWN);
+  pinMode(MODE_SWITCH, INPUT_PULLDOWN);
   pinMode(BAT, INPUT);
 
   pinMode(LED_R, OUTPUT);
@@ -155,7 +177,7 @@ void setup() {
   keyboard.setTapDelay(50);
   keyboard.setKeyGap(50);
   keyboard.begin();
-  Serial.println("bluetooth started");
+  Serial.println("bluetooth ready");
   writeRGB(LOW, HIGH, LOW);
   delay(5000);
 }
@@ -167,6 +189,7 @@ void loop() {
   skipBackwardButton = digitalRead(SKIP_BACKWARD);
   volumeUpButton = digitalRead(VOLUME_UP);
   volumeDownButton = digitalRead(VOLUME_DOWN);
+  modeSwitch = digitalRead(MODE_SWITCH);
 
   // update how long each button has been held
   uint32_t now = millis();
@@ -182,8 +205,25 @@ void loop() {
                    volumeDownButtonPressedAt, volumeDownButtonHeld);
 
 
-  if (usbConnected) {
+  if (Serial.available()) {
+    String command = Serial.readStringUntil('\n');
+    command.trim();
 
+    if (command == "GET") {
+      Serial.printf("button1=%d,%d\n", prefs.getInt("button01", MEDIA_PLAY_PAUSE), prefs.getInt("button11", KEY_RETURN));
+      Serial.printf("button2=%d,%d\n", prefs.getInt("button02", MEDIA_NEXT_TRACK), prefs.getInt("button12", KEY_RIGHT));
+      Serial.printf("button3=%d,%d\n", prefs.getInt("button03", MEDIA_PREV_TRACK), prefs.getInt("button13", KEY_LEFT));
+      Serial.printf("button4=%d,%d\n", prefs.getInt("button04", MEDIA_VOLUME_UP), prefs.getInt("button14", KEY_UP));
+      Serial.printf("button5=%d,%d\n", prefs.getInt("button05", MEDIA_VOLUME_DOWN), prefs.getInt("button15", KEY_DOWN));
+      Serial.println("OK");
+    } else if (command.startsWith("SET ")) {
+      int sep = command.indexOf(' ', 4);
+      if (sep != -1) {
+        String name = command.substring(4, sep);
+        uint16_t value = static_cast<uint16_t>(command.substring(sep+1).toInt());
+        setButtonPref(name, value);
+      }
+    } else Serial.println("ERROR unknown command");
   } else if (keyboard.isConnected()) {
     // just connected
     if (!connected) {
@@ -217,29 +257,29 @@ void loop() {
       keyboard.clearBonds();
     } else if (playPauseButton) {  // play/pause
       if (playPauseButtonHeld == 0)
-        keyboard.tap(MEDIA_PLAY_PAUSE);
+        keyboard.tap(button1[modeSwitch]);
       else if (playPauseButtonHeld > 1000)
-        keyboard.tap(MEDIA_PLAY_PAUSE, 0, 500);
+        keyboard.tap(button1[modeSwitch], 0, 500);
     } else if (skipForwardButton) {  // skip forward
       if (skipForwardButtonHeld == 0)
-        keyboard.tap(MEDIA_NEXT_TRACK);
+        keyboard.tap(button2[modeSwitch]);
       else if (skipForwardButtonHeld > 1000)
-        keyboard.tap(MEDIA_NEXT_TRACK, 0, 500);
+        keyboard.tap(button2[modeSwitch], 0, 500);
     } else if (skipBackwardButton) {  // skip backward
       if (skipBackwardButtonHeld == 0)
-        keyboard.tap(MEDIA_PREV_TRACK);
+        keyboard.tap(button3[modeSwitch]);
       else if (skipBackwardButtonHeld > 1000)
-        keyboard.tap(MEDIA_PREV_TRACK, 0, 500);
+        keyboard.tap(button3[modeSwitch], 0, 500);
     } else if (volumeUpButton) {  // volume up
       if (volumeUpButtonHeld == 0)
-        keyboard.tap(MEDIA_VOLUME_UP);
-      else if (volumeUpButtonHeld > 750)
-        keyboard.tap(MEDIA_VOLUME_UP, 0, 200);
+        keyboard.tap(button4[modeSwitch]);
+      else if (volumeUpButtonHeld > 250)
+        keyboard.tap(button4[modeSwitch], 0, 200);
     } else if (volumeDownButton) {  // volume down
       if (volumeDownButtonHeld == 0)
-        keyboard.tap(MEDIA_VOLUME_DOWN);
-      else if (volumeDownButtonHeld > 750)
-        keyboard.tap(MEDIA_VOLUME_DOWN, 0, 200);
+        keyboard.tap(button5[modeSwitch]);
+      else if (volumeDownButtonHeld > 250)
+        keyboard.tap(button5[modeSwitch], 0, 200);
     }
 
     // update battery level every 5 seconds

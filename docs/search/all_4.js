@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['keyboard_0',['keyboard',['../bt-media-remote_8ino.html#aaccd00e2c1a8312f7d62d59382ddd5e1',1,'bt-media-remote.ino']]]
+  ['loop_0',['loop',['../bt-media-remote_8ino.html#afe461d27b9c48d5921c00d521181f12f',1,'bt-media-remote.ino']]]
 ];

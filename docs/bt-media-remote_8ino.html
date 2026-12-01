@@ -115,6 +115,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('bt-media-remot
 <p>bluetooth media remote for the arduino nano esp32.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;HijelHID_BLEKeyboard.h&gt;</code><br />
+<code>#include &lt;Preferences.h&gt;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 <code>#include &lt;cstdio&gt;</code><br />
 </div><table class="memberdecls">
@@ -127,11 +128,12 @@ Enumerations</h2></td></tr>
 , <b>VOLUME_UP</b> = 5
 , <br />
 &#160;&#160;<b>VOLUME_DOWN</b> = 6
+, <b>MODE_SWITCH</b> = 7
 , <b>BAT</b> = A0
 , <b>LED_R</b> = A1
-, <b>LED_G</b> = A2
 , <br />
-&#160;&#160;<b>LED_B</b> = A3
+&#160;&#160;<b>LED_G</b> = A2
+, <b>LED_B</b> = A3
 <br />
  }</td></tr>
 <tr class="memdesc:a0f62fd11025d2b3b33fca8b40ecf0535"><td class="mdescLeft">&#160;</td><td class="mdescRight">pin numbers, buttons read HIGH when pressed.  <a href="#a0f62fd11025d2b3b33fca8b40ecf0535">More...</a><br /></td></tr>
@@ -144,6 +146,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a8249a19e574c440c6edccb3ecacb7e91"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the led color.  <br /></td></tr>
 <tr class="memitem:a46abd5300feb2599b7296596f7d94eef" id="r_a46abd5300feb2599b7296596f7d94eef"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a46abd5300feb2599b7296596f7d94eef">updateButtonHeld</a> (int button, int buttonLast, uint32_t now, uint32_t &amp;pressedAt, uint32_t &amp;held)</td></tr>
 <tr class="memdesc:a46abd5300feb2599b7296596f7d94eef"><td class="mdescLeft">&#160;</td><td class="mdescRight">work out how long a button has been held.  <br /></td></tr>
+<tr class="memitem:af44b38c768ac11e9acc75fef39a60eb7" id="r_af44b38c768ac11e9acc75fef39a60eb7"><td class="memItemLeft"><a id="af44b38c768ac11e9acc75fef39a60eb7" name="af44b38c768ac11e9acc75fef39a60eb7"></a>
+int&#160;</td><td class="memItemRight"><b>setButtonPref</b> (String name, uint16_t keyCode)</td></tr>
 <tr class="memitem:a4fc01d736fe50cf5b977f755b675f11d" id="r_a4fc01d736fe50cf5b977f755b675f11d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4fc01d736fe50cf5b977f755b675f11d">setup</a> ()</td></tr>
 <tr class="memdesc:a4fc01d736fe50cf5b977f755b675f11d"><td class="mdescLeft">&#160;</td><td class="mdescRight">start serial, the pins, and bluetooth.  <br /></td></tr>
 <tr class="memitem:afe461d27b9c48d5921c00d521181f12f" id="r_afe461d27b9c48d5921c00d521181f12f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afe461d27b9c48d5921c00d521181f12f">loop</a> ()</td></tr>
@@ -151,9 +155,24 @@ Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
+<tr class="memitem:a77f70a9d88156f5f7dbdd99bfaaee64e" id="r_a77f70a9d88156f5f7dbdd99bfaaee64e"><td class="memItemLeft">Preferences&#160;</td><td class="memItemRight"><a class="el" href="#a77f70a9d88156f5f7dbdd99bfaaee64e">prefs</a></td></tr>
+<tr class="memdesc:a77f70a9d88156f5f7dbdd99bfaaee64e"><td class="mdescLeft">&#160;</td><td class="mdescRight">preferences, storing the button configs  <br /></td></tr>
 <tr class="memitem:a9709aefe4930807392898aecb0cb8a79" id="r_a9709aefe4930807392898aecb0cb8a79"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a9709aefe4930807392898aecb0cb8a79">connected</a> = 0</td></tr>
 <tr class="memdesc:a9709aefe4930807392898aecb0cb8a79"><td class="mdescLeft">&#160;</td><td class="mdescRight">extra variable for detecting the moment when we are connected.  <br /></td></tr>
-<tr id="var-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">current button states</div></td></tr>
+<tr class="memitem:afd6a133642d784682fb4eb4c33ca2bd8" id="r_afd6a133642d784682fb4eb4c33ca2bd8"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#afd6a133642d784682fb4eb4c33ca2bd8">modeSwitch</a> = 0</td></tr>
+<tr class="memdesc:afd6a133642d784682fb4eb4c33ca2bd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">current state of the mode switch  <br /></td></tr>
+<tr id="var-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">button mappings for profile 1</div></td></tr>
+<tr class="memitem:a39ba4e63b69ebe6df52d974c03d4fba3" id="r_a39ba4e63b69ebe6df52d974c03d4fba3"><td class="memItemLeft"><a id="a39ba4e63b69ebe6df52d974c03d4fba3" name="a39ba4e63b69ebe6df52d974c03d4fba3"></a>
+uint16_t&#160;</td><td class="memItemRight"><b>button1</b> [2]</td></tr>
+<tr class="memitem:a36aef635869065b67432debd0d71df0f" id="r_a36aef635869065b67432debd0d71df0f"><td class="memItemLeft"><a id="a36aef635869065b67432debd0d71df0f" name="a36aef635869065b67432debd0d71df0f"></a>
+uint16_t&#160;</td><td class="memItemRight"><b>button2</b> [2]</td></tr>
+<tr class="memitem:abd22f80a60feeac63abe7005a5cfd3f8" id="r_abd22f80a60feeac63abe7005a5cfd3f8"><td class="memItemLeft"><a id="abd22f80a60feeac63abe7005a5cfd3f8" name="abd22f80a60feeac63abe7005a5cfd3f8"></a>
+uint16_t&#160;</td><td class="memItemRight"><b>button3</b> [2]</td></tr>
+<tr class="memitem:ac35268294316e6e829d67e0ed885f5d8" id="r_ac35268294316e6e829d67e0ed885f5d8"><td class="memItemLeft"><a id="ac35268294316e6e829d67e0ed885f5d8" name="ac35268294316e6e829d67e0ed885f5d8"></a>
+uint16_t&#160;</td><td class="memItemRight"><b>button4</b> [2]</td></tr>
+<tr class="memitem:aad3e9a9268fd4b55da58ee72a9e443dd" id="r_aad3e9a9268fd4b55da58ee72a9e443dd"><td class="memItemLeft"><a id="aad3e9a9268fd4b55da58ee72a9e443dd" name="aad3e9a9268fd4b55da58ee72a9e443dd"></a>
+uint16_t&#160;</td><td class="memItemRight"><b>button5</b> [2]</td></tr>
+<tr id="var-members-1" class="groupHeader"><td colspan="2"><div class="groupHeader">current button states</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>keep track of what buttons are currently held. </p>
 </div></td></tr>
 <tr class="memitem:aef8b967d7da0df22ef3950845526d6c1" id="r_aef8b967d7da0df22ef3950845526d6c1"><td class="memItemLeft"><a id="aef8b967d7da0df22ef3950845526d6c1" name="aef8b967d7da0df22ef3950845526d6c1"></a>
@@ -166,7 +185,7 @@ int&#160;</td><td class="memItemRight"><b>skipBackwardButton</b></td></tr>
 int&#160;</td><td class="memItemRight"><b>volumeUpButton</b></td></tr>
 <tr class="memitem:acd99a9ba0a9e6d998427e8984a8d9c0a" id="r_acd99a9ba0a9e6d998427e8984a8d9c0a"><td class="memItemLeft"><a id="acd99a9ba0a9e6d998427e8984a8d9c0a" name="acd99a9ba0a9e6d998427e8984a8d9c0a"></a>
 int&#160;</td><td class="memItemRight"><b>volumeDownButton</b> = 0</td></tr>
-<tr id="var-members-1" class="groupHeader"><td colspan="2"><div class="groupHeader">previous button states</div></td></tr>
+<tr id="var-members-2" class="groupHeader"><td colspan="2"><div class="groupHeader">previous button states</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>keep track of what buttons were pressed in the previous loop. </p>
 </div></td></tr>
 <tr class="memitem:a5677a1164f37b0833d2ab2d8a9016e35" id="r_a5677a1164f37b0833d2ab2d8a9016e35"><td class="memItemLeft"><a id="a5677a1164f37b0833d2ab2d8a9016e35" name="a5677a1164f37b0833d2ab2d8a9016e35"></a>
@@ -179,7 +198,7 @@ int&#160;</td><td class="memItemRight"><b>skipBackwardButtonLast</b></td></tr>
 int&#160;</td><td class="memItemRight"><b>volumeUpButtonLast</b></td></tr>
 <tr class="memitem:a5f9750d39e6b488f1039bfd7b0410693" id="r_a5f9750d39e6b488f1039bfd7b0410693"><td class="memItemLeft"><a id="a5f9750d39e6b488f1039bfd7b0410693" name="a5f9750d39e6b488f1039bfd7b0410693"></a>
 int&#160;</td><td class="memItemRight"><b>volumeDownButtonLast</b> = 0</td></tr>
-<tr id="var-members-2" class="groupHeader"><td colspan="2"><div class="groupHeader">held times</div></td></tr>
+<tr id="var-members-3" class="groupHeader"><td colspan="2"><div class="groupHeader">held times</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>how long each button has been held in milliseconds. </p>
 </div></td></tr>
 <tr class="memitem:ad131d97020b1b94322027196b2d254a5" id="r_ad131d97020b1b94322027196b2d254a5"><td class="memItemLeft"><a id="ad131d97020b1b94322027196b2d254a5" name="ad131d97020b1b94322027196b2d254a5"></a>
@@ -192,7 +211,7 @@ uint32_t&#160;</td><td class="memItemRight"><b>skipBackwardButtonHeld</b></td></
 uint32_t&#160;</td><td class="memItemRight"><b>volumeUpButtonHeld</b></td></tr>
 <tr class="memitem:a9a17218c9a4f56d6f43ae9288fbd53f8" id="r_a9a17218c9a4f56d6f43ae9288fbd53f8"><td class="memItemLeft"><a id="a9a17218c9a4f56d6f43ae9288fbd53f8" name="a9a17218c9a4f56d6f43ae9288fbd53f8"></a>
 uint32_t&#160;</td><td class="memItemRight"><b>volumeDownButtonHeld</b> = 0</td></tr>
-<tr id="var-members-3" class="groupHeader"><td colspan="2"><div class="groupHeader">press times</div></td></tr>
+<tr id="var-members-4" class="groupHeader"><td colspan="2"><div class="groupHeader">press times</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>when each button was pressed. </p>
 </div></td></tr>
 <tr class="memitem:a76ba4e55898304d22cb992c9cceacd82" id="r_a76ba4e55898304d22cb992c9cceacd82"><td class="memItemLeft"><a id="a76ba4e55898304d22cb992c9cceacd82" name="a76ba4e55898304d22cb992c9cceacd82"></a>
@@ -386,6 +405,38 @@ uint32_t&#160;</td><td class="memItemRight"><b>volumeDownButtonPressedAt</b> = 0
 </div><div class="memdoc">
 
 <p>extra variable for detecting the moment when we are connected. </p>
+
+</div>
+</div>
+<a id="afd6a133642d784682fb4eb4c33ca2bd8" name="afd6a133642d784682fb4eb4c33ca2bd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd6a133642d784682fb4eb4c33ca2bd8">&#9670;&#160;</a></span>modeSwitch</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int modeSwitch = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>current state of the mode switch </p>
+
+</div>
+</div>
+<a id="a77f70a9d88156f5f7dbdd99bfaaee64e" name="a77f70a9d88156f5f7dbdd99bfaaee64e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77f70a9d88156f5f7dbdd99bfaaee64e">&#9670;&#160;</a></span>prefs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Preferences prefs</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>preferences, storing the button configs </p>
 
 </div>
 </div>
