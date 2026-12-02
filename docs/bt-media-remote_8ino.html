@@ -146,8 +146,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:a8249a19e574c440c6edccb3ecacb7e91"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the led color.  <br /></td></tr>
 <tr class="memitem:a46abd5300feb2599b7296596f7d94eef" id="r_a46abd5300feb2599b7296596f7d94eef"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a46abd5300feb2599b7296596f7d94eef">updateButtonHeld</a> (int button, int buttonLast, uint32_t now, uint32_t &amp;pressedAt, uint32_t &amp;held)</td></tr>
 <tr class="memdesc:a46abd5300feb2599b7296596f7d94eef"><td class="mdescLeft">&#160;</td><td class="mdescRight">work out how long a button has been held.  <br /></td></tr>
-<tr class="memitem:af44b38c768ac11e9acc75fef39a60eb7" id="r_af44b38c768ac11e9acc75fef39a60eb7"><td class="memItemLeft"><a id="af44b38c768ac11e9acc75fef39a60eb7" name="af44b38c768ac11e9acc75fef39a60eb7"></a>
-int&#160;</td><td class="memItemRight"><b>setButtonPref</b> (String name, uint16_t keyCode)</td></tr>
+<tr class="memitem:af44b38c768ac11e9acc75fef39a60eb7" id="r_af44b38c768ac11e9acc75fef39a60eb7"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af44b38c768ac11e9acc75fef39a60eb7">setButtonPref</a> (String name, uint16_t keyCode)</td></tr>
+<tr class="memdesc:af44b38c768ac11e9acc75fef39a60eb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">write a new button pref to the internal storage  <br /></td></tr>
+<tr class="memitem:a17981a898367d977e394d81f18d10531" id="r_a17981a898367d977e394d81f18d10531"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a17981a898367d977e394d81f18d10531">tapMappedButton</a> (uint16_t keyCode, int profile, uint16_t delayMs=0, uint16_t keyGap=0)</td></tr>
+<tr class="memdesc:a17981a898367d977e394d81f18d10531"><td class="mdescLeft">&#160;</td><td class="mdescRight">taps the button based on the type of key  <br /></td></tr>
 <tr class="memitem:a4fc01d736fe50cf5b977f755b675f11d" id="r_a4fc01d736fe50cf5b977f755b675f11d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4fc01d736fe50cf5b977f755b675f11d">setup</a> ()</td></tr>
 <tr class="memdesc:a4fc01d736fe50cf5b977f755b675f11d"><td class="mdescLeft">&#160;</td><td class="mdescRight">start serial, the pins, and bluetooth.  <br /></td></tr>
 <tr class="memitem:afe461d27b9c48d5921c00d521181f12f" id="r_afe461d27b9c48d5921c00d521181f12f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afe461d27b9c48d5921c00d521181f12f">loop</a> ()</td></tr>
@@ -162,7 +164,7 @@ Variables</h2></td></tr>
 <tr class="memitem:afd6a133642d784682fb4eb4c33ca2bd8" id="r_afd6a133642d784682fb4eb4c33ca2bd8"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#afd6a133642d784682fb4eb4c33ca2bd8">modeSwitch</a> = 0</td></tr>
 <tr class="memdesc:afd6a133642d784682fb4eb4c33ca2bd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">current state of the mode switch  <br /></td></tr>
 <tr id="var-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">button mappings</div></td></tr>
-<tr><td colspan="2" class="ititle"><div class="groupText"><p>stored as {profile1, profile2} for easy switching </p>
+<tr><td colspan="2" class="ititle"><div class="groupText"><p>stored as {media profile, keyboard profile} </p>
 </div></td></tr>
 <tr class="memitem:a39ba4e63b69ebe6df52d974c03d4fba3" id="r_a39ba4e63b69ebe6df52d974c03d4fba3"><td class="memItemLeft"><a id="a39ba4e63b69ebe6df52d974c03d4fba3" name="a39ba4e63b69ebe6df52d974c03d4fba3"></a>
 uint16_t&#160;</td><td class="memItemRight"><b>button1</b> [2]</td></tr>
@@ -302,6 +304,33 @@ uint32_t&#160;</td><td class="memItemRight"><b>button5PressedAt</b> = 0</td></tr
 
 </div>
 </div>
+<a id="af44b38c768ac11e9acc75fef39a60eb7" name="af44b38c768ac11e9acc75fef39a60eb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af44b38c768ac11e9acc75fef39a60eb7">&#9670;&#160;</a></span>setButtonPref()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int setButtonPref </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>keyCode</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>write a new button pref to the internal storage </p>
+<ul>
+<li>name &ndash; name of the button (ex. "button01")</li>
+<li>keyCode &ndash; keycode of the new key </li>
+</ul>
+
+</div>
+</div>
 <a id="a4fc01d736fe50cf5b977f755b675f11d" name="a4fc01d736fe50cf5b977f755b675f11d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4fc01d736fe50cf5b977f755b675f11d">&#9670;&#160;</a></span>setup()</h2>
 
@@ -318,6 +347,41 @@ uint32_t&#160;</td><td class="memItemRight"><b>button5PressedAt</b> = 0</td></tr
 </div><div class="memdoc">
 
 <p>start serial, the pins, and bluetooth. </p>
+
+</div>
+</div>
+<a id="a17981a898367d977e394d81f18d10531" name="a17981a898367d977e394d81f18d10531"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17981a898367d977e394d81f18d10531">&#9670;&#160;</a></span>tapMappedButton()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void tapMappedButton </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>keyCode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>profile</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>delayMs</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>keyGap</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>taps the button based on the type of key </p>
+<p>type &ndash; media key (u16) or regular key (u8)</p>
+<p>the rest of the parameters follow that of keyboard.tap() </p>
 
 </div>
 </div>
