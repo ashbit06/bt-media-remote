@@ -286,8 +286,8 @@ void loop() {
         keyboard.tap(button5[modeSwitch], 0, 200);
     }
 
-    // update battery level every minute
-    if (now % 60000 == 0) {
+    // update battery level every 5 seconds
+    if (now % 5000 == 0) {
       keyboard.setBatteryLevel(analogRead(BAT));
       // TODO(ashbit06): use an actual battery percentage calculation
     }
