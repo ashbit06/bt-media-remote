@@ -1,0 +1,4252 @@
+[
+  [
+    {
+      "content": "#define KEY_MOD_LCTRL   ((uint8_t)0x01)  // Left Control",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 0,
+      "endPos": 56
+    },
+    {
+      "content": "KEY_MOD_LCTRL",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8,
+      "endPos": 21
+    },
+    {
+      "content": "0x01",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 34,
+      "endPos": 38
+    },
+    {
+      "content": "  // Left Control",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 39,
+      "endPos": 56
+    },
+    {
+      "content": "Left Control",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 44,
+      "endPos": 56
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_MOD_LSHIFT  ((uint8_t)0x02)  // Left Shift",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 57,
+      "endPos": 111
+    },
+    {
+      "content": "KEY_MOD_LSHIFT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 65,
+      "endPos": 79
+    },
+    {
+      "content": "0x02",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 91,
+      "endPos": 95
+    },
+    {
+      "content": "  // Left Shift",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 96,
+      "endPos": 111
+    },
+    {
+      "content": "Left Shift",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 101,
+      "endPos": 111
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_MOD_LALT    ((uint8_t)0x04)  // Left Alt",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 112,
+      "endPos": 164
+    },
+    {
+      "content": "KEY_MOD_LALT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 120,
+      "endPos": 132
+    },
+    {
+      "content": "0x04",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 146,
+      "endPos": 150
+    },
+    {
+      "content": "  // Left Alt",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 151,
+      "endPos": 164
+    },
+    {
+      "content": "Left Alt",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 156,
+      "endPos": 164
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_MOD_LGUI    ((uint8_t)0x08)  // Left GUI (Win/Cmd/Super)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 165,
+      "endPos": 233
+    },
+    {
+      "content": "KEY_MOD_LGUI",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 173,
+      "endPos": 185
+    },
+    {
+      "content": "0x08",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 199,
+      "endPos": 203
+    },
+    {
+      "content": "  // Left GUI (Win/Cmd/Super)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 204,
+      "endPos": 233
+    },
+    {
+      "content": "Left GUI (Win/Cmd/Super)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 209,
+      "endPos": 233
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_MOD_RCTRL   ((uint8_t)0x10)  // Right Control",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 234,
+      "endPos": 291
+    },
+    {
+      "content": "KEY_MOD_RCTRL",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 242,
+      "endPos": 255
+    },
+    {
+      "content": "0x10",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 268,
+      "endPos": 272
+    },
+    {
+      "content": "  // Right Control",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 273,
+      "endPos": 291
+    },
+    {
+      "content": "Right Control",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 278,
+      "endPos": 291
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_MOD_RSHIFT  ((uint8_t)0x20)  // Right Shift",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 292,
+      "endPos": 347
+    },
+    {
+      "content": "KEY_MOD_RSHIFT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 300,
+      "endPos": 314
+    },
+    {
+      "content": "0x20",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 326,
+      "endPos": 330
+    },
+    {
+      "content": "  // Right Shift",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 331,
+      "endPos": 347
+    },
+    {
+      "content": "Right Shift",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 336,
+      "endPos": 347
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_MOD_RALT    ((uint8_t)0x40)  // Right Alt (AltGr)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 348,
+      "endPos": 409
+    },
+    {
+      "content": "KEY_MOD_RALT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 356,
+      "endPos": 368
+    },
+    {
+      "content": "0x40",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 382,
+      "endPos": 386
+    },
+    {
+      "content": "  // Right Alt (AltGr)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 387,
+      "endPos": 409
+    },
+    {
+      "content": "Right Alt (AltGr)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 392,
+      "endPos": 409
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_MOD_RGUI    ((uint8_t)0x80)  // Right GUI",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 410,
+      "endPos": 463
+    },
+    {
+      "content": "KEY_MOD_RGUI",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 418,
+      "endPos": 430
+    },
+    {
+      "content": "0x80",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 444,
+      "endPos": 448
+    },
+    {
+      "content": "  // Right GUI",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 449,
+      "endPos": 463
+    },
+    {
+      "content": "Right GUI",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 454,
+      "endPos": 463
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_NONE        ((uint8_t)0x00)  // No key / key release",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 544,
+      "endPos": 608
+    },
+    {
+      "content": "KEY_NONE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 552,
+      "endPos": 560
+    },
+    {
+      "content": "0x00",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 578,
+      "endPos": 582
+    },
+    {
+      "content": "  // No key / key release",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 583,
+      "endPos": 608
+    },
+    {
+      "content": "No key / key release",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 588,
+      "endPos": 608
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_ERR_OVF     ((uint8_t)0x01)  // Keyboard Error Roll Over",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 609,
+      "endPos": 677
+    },
+    {
+      "content": "KEY_ERR_OVF",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 617,
+      "endPos": 628
+    },
+    {
+      "content": "0x01",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 643,
+      "endPos": 647
+    },
+    {
+      "content": "  // Keyboard Error Roll Over",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 648,
+      "endPos": 677
+    },
+    {
+      "content": "Keyboard Error Roll Over",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 653,
+      "endPos": 677
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_ERR_POST    ((uint8_t)0x02)  // Keyboard POST Fail",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 678,
+      "endPos": 740
+    },
+    {
+      "content": "KEY_ERR_POST",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 686,
+      "endPos": 698
+    },
+    {
+      "content": "0x02",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 712,
+      "endPos": 716
+    },
+    {
+      "content": "  // Keyboard POST Fail",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 717,
+      "endPos": 740
+    },
+    {
+      "content": "Keyboard POST Fail",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 722,
+      "endPos": 740
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_ERR_UND     ((uint8_t)0x03)  // Keyboard Error Undefined",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 741,
+      "endPos": 809
+    },
+    {
+      "content": "KEY_ERR_UND",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 749,
+      "endPos": 760
+    },
+    {
+      "content": "0x03",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 775,
+      "endPos": 779
+    },
+    {
+      "content": "  // Keyboard Error Undefined",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 780,
+      "endPos": 809
+    },
+    {
+      "content": "Keyboard Error Undefined",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 785,
+      "endPos": 809
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_A           ((uint8_t)0x04)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 890,
+      "endPos": 929
+    },
+    {
+      "content": "KEY_A",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 898,
+      "endPos": 903
+    },
+    {
+      "content": "0x04",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 924,
+      "endPos": 928
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_B           ((uint8_t)0x05)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 930,
+      "endPos": 969
+    },
+    {
+      "content": "KEY_B",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 938,
+      "endPos": 943
+    },
+    {
+      "content": "0x05",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 964,
+      "endPos": 968
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_C           ((uint8_t)0x06)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 970,
+      "endPos": 1009
+    },
+    {
+      "content": "KEY_C",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 978,
+      "endPos": 983
+    },
+    {
+      "content": "0x06",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1004,
+      "endPos": 1008
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_D           ((uint8_t)0x07)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1010,
+      "endPos": 1049
+    },
+    {
+      "content": "KEY_D",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1018,
+      "endPos": 1023
+    },
+    {
+      "content": "0x07",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1044,
+      "endPos": 1048
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_E           ((uint8_t)0x08)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1050,
+      "endPos": 1089
+    },
+    {
+      "content": "KEY_E",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1058,
+      "endPos": 1063
+    },
+    {
+      "content": "0x08",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1084,
+      "endPos": 1088
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F           ((uint8_t)0x09)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1090,
+      "endPos": 1129
+    },
+    {
+      "content": "KEY_F",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1098,
+      "endPos": 1103
+    },
+    {
+      "content": "0x09",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1124,
+      "endPos": 1128
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_G           ((uint8_t)0x0A)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1130,
+      "endPos": 1169
+    },
+    {
+      "content": "KEY_G",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1138,
+      "endPos": 1143
+    },
+    {
+      "content": "0x0A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1164,
+      "endPos": 1168
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_H           ((uint8_t)0x0B)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1170,
+      "endPos": 1209
+    },
+    {
+      "content": "KEY_H",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1178,
+      "endPos": 1183
+    },
+    {
+      "content": "0x0B",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1204,
+      "endPos": 1208
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_I           ((uint8_t)0x0C)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1210,
+      "endPos": 1249
+    },
+    {
+      "content": "KEY_I",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1218,
+      "endPos": 1223
+    },
+    {
+      "content": "0x0C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1244,
+      "endPos": 1248
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_J           ((uint8_t)0x0D)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1250,
+      "endPos": 1289
+    },
+    {
+      "content": "KEY_J",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1258,
+      "endPos": 1263
+    },
+    {
+      "content": "0x0D",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1284,
+      "endPos": 1288
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_K           ((uint8_t)0x0E)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1290,
+      "endPos": 1329
+    },
+    {
+      "content": "KEY_K",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1298,
+      "endPos": 1303
+    },
+    {
+      "content": "0x0E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1324,
+      "endPos": 1328
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_L           ((uint8_t)0x0F)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1330,
+      "endPos": 1369
+    },
+    {
+      "content": "KEY_L",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1338,
+      "endPos": 1343
+    },
+    {
+      "content": "0x0F",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1364,
+      "endPos": 1368
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_M           ((uint8_t)0x10)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1370,
+      "endPos": 1409
+    },
+    {
+      "content": "KEY_M",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1378,
+      "endPos": 1383
+    },
+    {
+      "content": "0x10",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1404,
+      "endPos": 1408
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_N           ((uint8_t)0x11)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1410,
+      "endPos": 1449
+    },
+    {
+      "content": "KEY_N",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1418,
+      "endPos": 1423
+    },
+    {
+      "content": "0x11",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1444,
+      "endPos": 1448
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_O           ((uint8_t)0x12)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1450,
+      "endPos": 1489
+    },
+    {
+      "content": "KEY_O",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1458,
+      "endPos": 1463
+    },
+    {
+      "content": "0x12",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1484,
+      "endPos": 1488
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_P           ((uint8_t)0x13)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1490,
+      "endPos": 1529
+    },
+    {
+      "content": "KEY_P",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1498,
+      "endPos": 1503
+    },
+    {
+      "content": "0x13",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1524,
+      "endPos": 1528
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_Q           ((uint8_t)0x14)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1530,
+      "endPos": 1569
+    },
+    {
+      "content": "KEY_Q",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1538,
+      "endPos": 1543
+    },
+    {
+      "content": "0x14",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1564,
+      "endPos": 1568
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_R           ((uint8_t)0x15)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1570,
+      "endPos": 1609
+    },
+    {
+      "content": "KEY_R",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1578,
+      "endPos": 1583
+    },
+    {
+      "content": "0x15",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1604,
+      "endPos": 1608
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_S           ((uint8_t)0x16)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1610,
+      "endPos": 1649
+    },
+    {
+      "content": "KEY_S",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1618,
+      "endPos": 1623
+    },
+    {
+      "content": "0x16",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1644,
+      "endPos": 1648
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_T           ((uint8_t)0x17)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1650,
+      "endPos": 1689
+    },
+    {
+      "content": "KEY_T",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1658,
+      "endPos": 1663
+    },
+    {
+      "content": "0x17",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1684,
+      "endPos": 1688
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_U           ((uint8_t)0x18)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1690,
+      "endPos": 1729
+    },
+    {
+      "content": "KEY_U",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1698,
+      "endPos": 1703
+    },
+    {
+      "content": "0x18",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1724,
+      "endPos": 1728
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_V           ((uint8_t)0x19)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1730,
+      "endPos": 1769
+    },
+    {
+      "content": "KEY_V",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1738,
+      "endPos": 1743
+    },
+    {
+      "content": "0x19",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1764,
+      "endPos": 1768
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_W           ((uint8_t)0x1A)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1770,
+      "endPos": 1809
+    },
+    {
+      "content": "KEY_W",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1778,
+      "endPos": 1783
+    },
+    {
+      "content": "0x1A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1804,
+      "endPos": 1808
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_X           ((uint8_t)0x1B)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1810,
+      "endPos": 1849
+    },
+    {
+      "content": "KEY_X",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1818,
+      "endPos": 1823
+    },
+    {
+      "content": "0x1B",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1844,
+      "endPos": 1848
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_Y           ((uint8_t)0x1C)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1850,
+      "endPos": 1889
+    },
+    {
+      "content": "KEY_Y",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1858,
+      "endPos": 1863
+    },
+    {
+      "content": "0x1C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1884,
+      "endPos": 1888
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_Z           ((uint8_t)0x1D)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1890,
+      "endPos": 1929
+    },
+    {
+      "content": "KEY_Z",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1898,
+      "endPos": 1903
+    },
+    {
+      "content": "0x1D",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1924,
+      "endPos": 1928
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_1           ((uint8_t)0x1E)  // 1 and !",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2010,
+      "endPos": 2061
+    },
+    {
+      "content": "KEY_1",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2018,
+      "endPos": 2023
+    },
+    {
+      "content": "0x1E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2044,
+      "endPos": 2048
+    },
+    {
+      "content": "  // 1 and !",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2049,
+      "endPos": 2061
+    },
+    {
+      "content": "1 and !",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2054,
+      "endPos": 2061
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_2           ((uint8_t)0x1F)  // 2 and @",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2062,
+      "endPos": 2113
+    },
+    {
+      "content": "KEY_2",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2070,
+      "endPos": 2075
+    },
+    {
+      "content": "0x1F",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2096,
+      "endPos": 2100
+    },
+    {
+      "content": "  // 2 and @",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2101,
+      "endPos": 2113
+    },
+    {
+      "content": "2 and @",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2106,
+      "endPos": 2113
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_3           ((uint8_t)0x20)  // 3 and #",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2114,
+      "endPos": 2165
+    },
+    {
+      "content": "KEY_3",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2122,
+      "endPos": 2127
+    },
+    {
+      "content": "0x20",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2148,
+      "endPos": 2152
+    },
+    {
+      "content": "  // 3 and #",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2153,
+      "endPos": 2165
+    },
+    {
+      "content": "3 and #",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2158,
+      "endPos": 2165
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_4           ((uint8_t)0x21)  // 4 and $",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2166,
+      "endPos": 2217
+    },
+    {
+      "content": "KEY_4",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2174,
+      "endPos": 2179
+    },
+    {
+      "content": "0x21",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2200,
+      "endPos": 2204
+    },
+    {
+      "content": "  // 4 and $",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2205,
+      "endPos": 2217
+    },
+    {
+      "content": "4 and $",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2210,
+      "endPos": 2217
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_5           ((uint8_t)0x22)  // 5 and %",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2218,
+      "endPos": 2269
+    },
+    {
+      "content": "KEY_5",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2226,
+      "endPos": 2231
+    },
+    {
+      "content": "0x22",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2252,
+      "endPos": 2256
+    },
+    {
+      "content": "  // 5 and %",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2257,
+      "endPos": 2269
+    },
+    {
+      "content": "5 and %",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2262,
+      "endPos": 2269
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_6           ((uint8_t)0x23)  // 6 and ^",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2270,
+      "endPos": 2321
+    },
+    {
+      "content": "KEY_6",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2278,
+      "endPos": 2283
+    },
+    {
+      "content": "0x23",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2304,
+      "endPos": 2308
+    },
+    {
+      "content": "  // 6 and ^",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2309,
+      "endPos": 2321
+    },
+    {
+      "content": "6 and ^",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2314,
+      "endPos": 2321
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_7           ((uint8_t)0x24)  // 7 and &",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2322,
+      "endPos": 2373
+    },
+    {
+      "content": "KEY_7",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2330,
+      "endPos": 2335
+    },
+    {
+      "content": "0x24",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2356,
+      "endPos": 2360
+    },
+    {
+      "content": "  // 7 and &",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2361,
+      "endPos": 2373
+    },
+    {
+      "content": "7 and &",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2366,
+      "endPos": 2373
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_8           ((uint8_t)0x25)  // 8 and *",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2374,
+      "endPos": 2425
+    },
+    {
+      "content": "KEY_8",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2382,
+      "endPos": 2387
+    },
+    {
+      "content": "0x25",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2408,
+      "endPos": 2412
+    },
+    {
+      "content": "  // 8 and *",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2413,
+      "endPos": 2425
+    },
+    {
+      "content": "8 and *",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2418,
+      "endPos": 2425
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_9           ((uint8_t)0x26)  // 9 and (",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2426,
+      "endPos": 2477
+    },
+    {
+      "content": "KEY_9",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2434,
+      "endPos": 2439
+    },
+    {
+      "content": "0x26",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2460,
+      "endPos": 2464
+    },
+    {
+      "content": "  // 9 and (",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2465,
+      "endPos": 2477
+    },
+    {
+      "content": "9 and (",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2470,
+      "endPos": 2477
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_0           ((uint8_t)0x27)  // 0 and )",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2478,
+      "endPos": 2529
+    },
+    {
+      "content": "KEY_0",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2486,
+      "endPos": 2491
+    },
+    {
+      "content": "0x27",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2512,
+      "endPos": 2516
+    },
+    {
+      "content": "  // 0 and )",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2517,
+      "endPos": 2529
+    },
+    {
+      "content": "0 and )",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2522,
+      "endPos": 2529
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_RETURN      ((uint8_t)0x28)  // Enter (main keyboard)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2610,
+      "endPos": 2675
+    },
+    {
+      "content": "KEY_RETURN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2618,
+      "endPos": 2628
+    },
+    {
+      "content": "0x28",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2644,
+      "endPos": 2648
+    },
+    {
+      "content": "  // Enter (main keyboard)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2649,
+      "endPos": 2675
+    },
+    {
+      "content": "Enter (main keyboard)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2654,
+      "endPos": 2675
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_ESCAPE      ((uint8_t)0x29)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2676,
+      "endPos": 2715
+    },
+    {
+      "content": "KEY_ESCAPE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2684,
+      "endPos": 2694
+    },
+    {
+      "content": "0x29",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2710,
+      "endPos": 2714
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_BACKSPACE   ((uint8_t)0x2A)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2716,
+      "endPos": 2755
+    },
+    {
+      "content": "KEY_BACKSPACE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2724,
+      "endPos": 2737
+    },
+    {
+      "content": "0x2A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2750,
+      "endPos": 2754
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_TAB         ((uint8_t)0x2B)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2756,
+      "endPos": 2795
+    },
+    {
+      "content": "KEY_TAB",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2764,
+      "endPos": 2771
+    },
+    {
+      "content": "0x2B",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2790,
+      "endPos": 2794
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_SPACE       ((uint8_t)0x2C)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2796,
+      "endPos": 2835
+    },
+    {
+      "content": "KEY_SPACE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2804,
+      "endPos": 2813
+    },
+    {
+      "content": "0x2C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2830,
+      "endPos": 2834
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_MINUS       ((uint8_t)0x2D)  // - and _",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2916,
+      "endPos": 2967
+    },
+    {
+      "content": "KEY_MINUS",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2924,
+      "endPos": 2933
+    },
+    {
+      "content": "0x2D",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2950,
+      "endPos": 2954
+    },
+    {
+      "content": "  // - and _",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2955,
+      "endPos": 2967
+    },
+    {
+      "content": "- and _",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2960,
+      "endPos": 2967
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_EQUAL       ((uint8_t)0x2E)  // = and +",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2968,
+      "endPos": 3019
+    },
+    {
+      "content": "KEY_EQUAL",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2976,
+      "endPos": 2985
+    },
+    {
+      "content": "0x2E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3002,
+      "endPos": 3006
+    },
+    {
+      "content": "  // = and +",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3007,
+      "endPos": 3019
+    },
+    {
+      "content": "= and +",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3012,
+      "endPos": 3019
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LEFTBRACE   ((uint8_t)0x2F)  // [ and {",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3020,
+      "endPos": 3071
+    },
+    {
+      "content": "KEY_LEFTBRACE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3028,
+      "endPos": 3041
+    },
+    {
+      "content": "0x2F",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3054,
+      "endPos": 3058
+    },
+    {
+      "content": "  // [ and {",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3059,
+      "endPos": 3071
+    },
+    {
+      "content": "[ and {",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3064,
+      "endPos": 3071
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_RIGHTBRACE  ((uint8_t)0x30)  // ] and }",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3072,
+      "endPos": 3123
+    },
+    {
+      "content": "KEY_RIGHTBRACE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3080,
+      "endPos": 3094
+    },
+    {
+      "content": "0x30",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3106,
+      "endPos": 3110
+    },
+    {
+      "content": "  // ] and }",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3111,
+      "endPos": 3123
+    },
+    {
+      "content": "] and }",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3116,
+      "endPos": 3123
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_BACKSLASH   ((uint8_t)0x31)  // \\ and |",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3124,
+      "endPos": 3175
+    },
+    {
+      "content": "KEY_BACKSLASH",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3132,
+      "endPos": 3145
+    },
+    {
+      "content": "0x31",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3158,
+      "endPos": 3162
+    },
+    {
+      "content": "  // \\ and |",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3163,
+      "endPos": 3175
+    },
+    {
+      "content": "\\ and |",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3168,
+      "endPos": 3175
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_HASH_TILDE  ((uint8_t)0x32)  // Non-US # and ~",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3176,
+      "endPos": 3234
+    },
+    {
+      "content": "KEY_HASH_TILDE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3184,
+      "endPos": 3198
+    },
+    {
+      "content": "0x32",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3210,
+      "endPos": 3214
+    },
+    {
+      "content": "  // Non-US # and ~",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3215,
+      "endPos": 3234
+    },
+    {
+      "content": "Non-US # and ~",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3220,
+      "endPos": 3234
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_SEMICOLON   ((uint8_t)0x33)  // ; and :",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3235,
+      "endPos": 3286
+    },
+    {
+      "content": "KEY_SEMICOLON",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3243,
+      "endPos": 3256
+    },
+    {
+      "content": "0x33",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3269,
+      "endPos": 3273
+    },
+    {
+      "content": "  // ; and :",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3274,
+      "endPos": 3286
+    },
+    {
+      "content": "; and :",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3279,
+      "endPos": 3286
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_APOSTROPHE  ((uint8_t)0x34)  // ' and \"",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3287,
+      "endPos": 3338
+    },
+    {
+      "content": "KEY_APOSTROPHE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3295,
+      "endPos": 3309
+    },
+    {
+      "content": "0x34",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3321,
+      "endPos": 3325
+    },
+    {
+      "content": "  // ' and \"",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3326,
+      "endPos": 3338
+    },
+    {
+      "content": "' and \"",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3331,
+      "endPos": 3338
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_GRAVE       ((uint8_t)0x35)  // ` and ~",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3339,
+      "endPos": 3390
+    },
+    {
+      "content": "KEY_GRAVE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3347,
+      "endPos": 3356
+    },
+    {
+      "content": "0x35",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3373,
+      "endPos": 3377
+    },
+    {
+      "content": "  // ` and ~",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3378,
+      "endPos": 3390
+    },
+    {
+      "content": "` and ~",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3383,
+      "endPos": 3390
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_COMMA       ((uint8_t)0x36)  // , and <",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3391,
+      "endPos": 3442
+    },
+    {
+      "content": "KEY_COMMA",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3399,
+      "endPos": 3408
+    },
+    {
+      "content": "0x36",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3425,
+      "endPos": 3429
+    },
+    {
+      "content": "  // , and <",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3430,
+      "endPos": 3442
+    },
+    {
+      "content": ", and <",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3435,
+      "endPos": 3442
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_DOT         ((uint8_t)0x37)  // . and >",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3443,
+      "endPos": 3494
+    },
+    {
+      "content": "KEY_DOT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3451,
+      "endPos": 3458
+    },
+    {
+      "content": "0x37",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3477,
+      "endPos": 3481
+    },
+    {
+      "content": "  // . and >",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3482,
+      "endPos": 3494
+    },
+    {
+      "content": ". and >",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3487,
+      "endPos": 3494
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_SLASH       ((uint8_t)0x38)  // / and ?",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3495,
+      "endPos": 3546
+    },
+    {
+      "content": "KEY_SLASH",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3503,
+      "endPos": 3512
+    },
+    {
+      "content": "0x38",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3529,
+      "endPos": 3533
+    },
+    {
+      "content": "  // / and ?",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3534,
+      "endPos": 3546
+    },
+    {
+      "content": "/ and ?",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3539,
+      "endPos": 3546
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_CAPS_LOCK   ((uint8_t)0x39)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3627,
+      "endPos": 3666
+    },
+    {
+      "content": "KEY_CAPS_LOCK",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3635,
+      "endPos": 3648
+    },
+    {
+      "content": "0x39",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3661,
+      "endPos": 3665
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_SCROLL_LOCK ((uint8_t)0x47)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3667,
+      "endPos": 3706
+    },
+    {
+      "content": "KEY_SCROLL_LOCK",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3675,
+      "endPos": 3690
+    },
+    {
+      "content": "0x47",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3701,
+      "endPos": 3705
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_NUM_LOCK    ((uint8_t)0x53)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3707,
+      "endPos": 3746
+    },
+    {
+      "content": "KEY_NUM_LOCK",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3715,
+      "endPos": 3727
+    },
+    {
+      "content": "0x53",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3741,
+      "endPos": 3745
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F1          ((uint8_t)0x3A)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3827,
+      "endPos": 3866
+    },
+    {
+      "content": "KEY_F1",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3835,
+      "endPos": 3841
+    },
+    {
+      "content": "0x3A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3861,
+      "endPos": 3865
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F2          ((uint8_t)0x3B)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3867,
+      "endPos": 3906
+    },
+    {
+      "content": "KEY_F2",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3875,
+      "endPos": 3881
+    },
+    {
+      "content": "0x3B",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3901,
+      "endPos": 3905
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F3          ((uint8_t)0x3C)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3907,
+      "endPos": 3946
+    },
+    {
+      "content": "KEY_F3",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3915,
+      "endPos": 3921
+    },
+    {
+      "content": "0x3C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3941,
+      "endPos": 3945
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F4          ((uint8_t)0x3D)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3947,
+      "endPos": 3986
+    },
+    {
+      "content": "KEY_F4",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3955,
+      "endPos": 3961
+    },
+    {
+      "content": "0x3D",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3981,
+      "endPos": 3985
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F5          ((uint8_t)0x3E)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3987,
+      "endPos": 4026
+    },
+    {
+      "content": "KEY_F5",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3995,
+      "endPos": 4001
+    },
+    {
+      "content": "0x3E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4021,
+      "endPos": 4025
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F6          ((uint8_t)0x3F)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4027,
+      "endPos": 4066
+    },
+    {
+      "content": "KEY_F6",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4035,
+      "endPos": 4041
+    },
+    {
+      "content": "0x3F",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4061,
+      "endPos": 4065
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F7          ((uint8_t)0x40)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4067,
+      "endPos": 4106
+    },
+    {
+      "content": "KEY_F7",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4075,
+      "endPos": 4081
+    },
+    {
+      "content": "0x40",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4101,
+      "endPos": 4105
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F8          ((uint8_t)0x41)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4107,
+      "endPos": 4146
+    },
+    {
+      "content": "KEY_F8",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4115,
+      "endPos": 4121
+    },
+    {
+      "content": "0x41",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4141,
+      "endPos": 4145
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F9          ((uint8_t)0x42)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4147,
+      "endPos": 4186
+    },
+    {
+      "content": "KEY_F9",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4155,
+      "endPos": 4161
+    },
+    {
+      "content": "0x42",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4181,
+      "endPos": 4185
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F10         ((uint8_t)0x43)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4187,
+      "endPos": 4226
+    },
+    {
+      "content": "KEY_F10",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4195,
+      "endPos": 4202
+    },
+    {
+      "content": "0x43",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4221,
+      "endPos": 4225
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F11         ((uint8_t)0x44)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4227,
+      "endPos": 4266
+    },
+    {
+      "content": "KEY_F11",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4235,
+      "endPos": 4242
+    },
+    {
+      "content": "0x44",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4261,
+      "endPos": 4265
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F12         ((uint8_t)0x45)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4267,
+      "endPos": 4306
+    },
+    {
+      "content": "KEY_F12",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4275,
+      "endPos": 4282
+    },
+    {
+      "content": "0x45",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4301,
+      "endPos": 4305
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F13         ((uint8_t)0x68)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4307,
+      "endPos": 4346
+    },
+    {
+      "content": "KEY_F13",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4315,
+      "endPos": 4322
+    },
+    {
+      "content": "0x68",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4341,
+      "endPos": 4345
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F14         ((uint8_t)0x69)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4347,
+      "endPos": 4386
+    },
+    {
+      "content": "KEY_F14",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4355,
+      "endPos": 4362
+    },
+    {
+      "content": "0x69",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4381,
+      "endPos": 4385
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F15         ((uint8_t)0x6A)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4387,
+      "endPos": 4426
+    },
+    {
+      "content": "KEY_F15",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4395,
+      "endPos": 4402
+    },
+    {
+      "content": "0x6A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4421,
+      "endPos": 4425
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F16         ((uint8_t)0x6B)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4427,
+      "endPos": 4466
+    },
+    {
+      "content": "KEY_F16",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4435,
+      "endPos": 4442
+    },
+    {
+      "content": "0x6B",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4461,
+      "endPos": 4465
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F17         ((uint8_t)0x6C)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4467,
+      "endPos": 4506
+    },
+    {
+      "content": "KEY_F17",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4475,
+      "endPos": 4482
+    },
+    {
+      "content": "0x6C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4501,
+      "endPos": 4505
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F18         ((uint8_t)0x6D)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4507,
+      "endPos": 4546
+    },
+    {
+      "content": "KEY_F18",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4515,
+      "endPos": 4522
+    },
+    {
+      "content": "0x6D",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4541,
+      "endPos": 4545
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F19         ((uint8_t)0x6E)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4547,
+      "endPos": 4586
+    },
+    {
+      "content": "KEY_F19",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4555,
+      "endPos": 4562
+    },
+    {
+      "content": "0x6E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4581,
+      "endPos": 4585
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F20         ((uint8_t)0x6F)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4587,
+      "endPos": 4626
+    },
+    {
+      "content": "KEY_F20",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4595,
+      "endPos": 4602
+    },
+    {
+      "content": "0x6F",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4621,
+      "endPos": 4625
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F21         ((uint8_t)0x70)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4627,
+      "endPos": 4666
+    },
+    {
+      "content": "KEY_F21",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4635,
+      "endPos": 4642
+    },
+    {
+      "content": "0x70",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4661,
+      "endPos": 4665
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F22         ((uint8_t)0x71)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4667,
+      "endPos": 4706
+    },
+    {
+      "content": "KEY_F22",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4675,
+      "endPos": 4682
+    },
+    {
+      "content": "0x71",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4701,
+      "endPos": 4705
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F23         ((uint8_t)0x72)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4707,
+      "endPos": 4746
+    },
+    {
+      "content": "KEY_F23",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4715,
+      "endPos": 4722
+    },
+    {
+      "content": "0x72",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4741,
+      "endPos": 4745
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_F24         ((uint8_t)0x73)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4747,
+      "endPos": 4786
+    },
+    {
+      "content": "KEY_F24",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4755,
+      "endPos": 4762
+    },
+    {
+      "content": "0x73",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4781,
+      "endPos": 4785
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_PRINT_SCREEN  ((uint8_t)0x46)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4866,
+      "endPos": 4907
+    },
+    {
+      "content": "KEY_PRINT_SCREEN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4874,
+      "endPos": 4890
+    },
+    {
+      "content": "0x46",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4902,
+      "endPos": 4906
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_PAUSE         ((uint8_t)0x48)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4908,
+      "endPos": 4949
+    },
+    {
+      "content": "KEY_PAUSE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4916,
+      "endPos": 4925
+    },
+    {
+      "content": "0x48",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4944,
+      "endPos": 4948
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_INSERT        ((uint8_t)0x49)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4950,
+      "endPos": 4991
+    },
+    {
+      "content": "KEY_INSERT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 4958,
+      "endPos": 4968
+    },
+    {
+      "content": "0x49",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 4986,
+      "endPos": 4990
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_HOME          ((uint8_t)0x4A)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 4992,
+      "endPos": 5033
+    },
+    {
+      "content": "KEY_HOME",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5000,
+      "endPos": 5008
+    },
+    {
+      "content": "0x4A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5028,
+      "endPos": 5032
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_PAGE_UP       ((uint8_t)0x4B)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5034,
+      "endPos": 5075
+    },
+    {
+      "content": "KEY_PAGE_UP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5042,
+      "endPos": 5053
+    },
+    {
+      "content": "0x4B",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5070,
+      "endPos": 5074
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_DELETE        ((uint8_t)0x4C)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5076,
+      "endPos": 5117
+    },
+    {
+      "content": "KEY_DELETE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5084,
+      "endPos": 5094
+    },
+    {
+      "content": "0x4C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5112,
+      "endPos": 5116
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_END           ((uint8_t)0x4D)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5118,
+      "endPos": 5159
+    },
+    {
+      "content": "KEY_END",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5126,
+      "endPos": 5133
+    },
+    {
+      "content": "0x4D",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5154,
+      "endPos": 5158
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_PAGE_DOWN     ((uint8_t)0x4E)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5160,
+      "endPos": 5201
+    },
+    {
+      "content": "KEY_PAGE_DOWN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5168,
+      "endPos": 5181
+    },
+    {
+      "content": "0x4E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5196,
+      "endPos": 5200
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_RIGHT         ((uint8_t)0x4F)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5282,
+      "endPos": 5323
+    },
+    {
+      "content": "KEY_RIGHT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5290,
+      "endPos": 5299
+    },
+    {
+      "content": "0x4F",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5318,
+      "endPos": 5322
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LEFT          ((uint8_t)0x50)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5324,
+      "endPos": 5365
+    },
+    {
+      "content": "KEY_LEFT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5332,
+      "endPos": 5340
+    },
+    {
+      "content": "0x50",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5360,
+      "endPos": 5364
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_DOWN          ((uint8_t)0x51)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5366,
+      "endPos": 5407
+    },
+    {
+      "content": "KEY_DOWN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5374,
+      "endPos": 5382
+    },
+    {
+      "content": "0x51",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5402,
+      "endPos": 5406
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_UP            ((uint8_t)0x52)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5408,
+      "endPos": 5449
+    },
+    {
+      "content": "KEY_UP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5416,
+      "endPos": 5422
+    },
+    {
+      "content": "0x52",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5444,
+      "endPos": 5448
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_SLASH      ((uint8_t)0x54)  // Keypad /",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5530,
+      "endPos": 5584
+    },
+    {
+      "content": "KEY_KP_SLASH",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5538,
+      "endPos": 5550
+    },
+    {
+      "content": "0x54",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5566,
+      "endPos": 5570
+    },
+    {
+      "content": "  // Keypad /",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 5571,
+      "endPos": 5584
+    },
+    {
+      "content": "Keypad /",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 5576,
+      "endPos": 5584
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_ASTERISK   ((uint8_t)0x55)  // Keypad *",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5585,
+      "endPos": 5639
+    },
+    {
+      "content": "KEY_KP_ASTERISK",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5593,
+      "endPos": 5608
+    },
+    {
+      "content": "0x55",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5621,
+      "endPos": 5625
+    },
+    {
+      "content": "  // Keypad *",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 5626,
+      "endPos": 5639
+    },
+    {
+      "content": "Keypad *",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 5631,
+      "endPos": 5639
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_MINUS      ((uint8_t)0x56)  // Keypad -",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5640,
+      "endPos": 5694
+    },
+    {
+      "content": "KEY_KP_MINUS",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5648,
+      "endPos": 5660
+    },
+    {
+      "content": "0x56",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5676,
+      "endPos": 5680
+    },
+    {
+      "content": "  // Keypad -",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 5681,
+      "endPos": 5694
+    },
+    {
+      "content": "Keypad -",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 5686,
+      "endPos": 5694
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_PLUS       ((uint8_t)0x57)  // Keypad +",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5695,
+      "endPos": 5749
+    },
+    {
+      "content": "KEY_KP_PLUS",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5703,
+      "endPos": 5714
+    },
+    {
+      "content": "0x57",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5731,
+      "endPos": 5735
+    },
+    {
+      "content": "  // Keypad +",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 5736,
+      "endPos": 5749
+    },
+    {
+      "content": "Keypad +",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 5741,
+      "endPos": 5749
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_ENTER      ((uint8_t)0x58)  // Keypad Enter",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5750,
+      "endPos": 5808
+    },
+    {
+      "content": "KEY_KP_ENTER",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5758,
+      "endPos": 5770
+    },
+    {
+      "content": "0x58",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5786,
+      "endPos": 5790
+    },
+    {
+      "content": "  // Keypad Enter",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 5791,
+      "endPos": 5808
+    },
+    {
+      "content": "Keypad Enter",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 5796,
+      "endPos": 5808
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_1          ((uint8_t)0x59)  // Keypad 1 / End",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5809,
+      "endPos": 5869
+    },
+    {
+      "content": "KEY_KP_1",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5817,
+      "endPos": 5825
+    },
+    {
+      "content": "0x59",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5845,
+      "endPos": 5849
+    },
+    {
+      "content": "  // Keypad 1 / End",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 5850,
+      "endPos": 5869
+    },
+    {
+      "content": "Keypad 1 / End",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 5855,
+      "endPos": 5869
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_2          ((uint8_t)0x5A)  // Keypad 2 / Down",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5870,
+      "endPos": 5931
+    },
+    {
+      "content": "KEY_KP_2",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5878,
+      "endPos": 5886
+    },
+    {
+      "content": "0x5A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5906,
+      "endPos": 5910
+    },
+    {
+      "content": "  // Keypad 2 / Down",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 5911,
+      "endPos": 5931
+    },
+    {
+      "content": "Keypad 2 / Down",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 5916,
+      "endPos": 5931
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_3          ((uint8_t)0x5B)  // Keypad 3 / PageDn",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5932,
+      "endPos": 5995
+    },
+    {
+      "content": "KEY_KP_3",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 5940,
+      "endPos": 5948
+    },
+    {
+      "content": "0x5B",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 5968,
+      "endPos": 5972
+    },
+    {
+      "content": "  // Keypad 3 / PageDn",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 5973,
+      "endPos": 5995
+    },
+    {
+      "content": "Keypad 3 / PageDn",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 5978,
+      "endPos": 5995
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_4          ((uint8_t)0x5C)  // Keypad 4 / Left",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 5996,
+      "endPos": 6057
+    },
+    {
+      "content": "KEY_KP_4",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6004,
+      "endPos": 6012
+    },
+    {
+      "content": "0x5C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6032,
+      "endPos": 6036
+    },
+    {
+      "content": "  // Keypad 4 / Left",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6037,
+      "endPos": 6057
+    },
+    {
+      "content": "Keypad 4 / Left",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6042,
+      "endPos": 6057
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_5          ((uint8_t)0x5D)  // Keypad 5",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6058,
+      "endPos": 6112
+    },
+    {
+      "content": "KEY_KP_5",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6066,
+      "endPos": 6074
+    },
+    {
+      "content": "0x5D",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6094,
+      "endPos": 6098
+    },
+    {
+      "content": "  // Keypad 5",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6099,
+      "endPos": 6112
+    },
+    {
+      "content": "Keypad 5",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6104,
+      "endPos": 6112
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_6          ((uint8_t)0x5E)  // Keypad 6 / Right",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6113,
+      "endPos": 6175
+    },
+    {
+      "content": "KEY_KP_6",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6121,
+      "endPos": 6129
+    },
+    {
+      "content": "0x5E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6149,
+      "endPos": 6153
+    },
+    {
+      "content": "  // Keypad 6 / Right",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6154,
+      "endPos": 6175
+    },
+    {
+      "content": "Keypad 6 / Right",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6159,
+      "endPos": 6175
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_7          ((uint8_t)0x5F)  // Keypad 7 / Home",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6176,
+      "endPos": 6237
+    },
+    {
+      "content": "KEY_KP_7",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6184,
+      "endPos": 6192
+    },
+    {
+      "content": "0x5F",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6212,
+      "endPos": 6216
+    },
+    {
+      "content": "  // Keypad 7 / Home",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6217,
+      "endPos": 6237
+    },
+    {
+      "content": "Keypad 7 / Home",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6222,
+      "endPos": 6237
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_8          ((uint8_t)0x60)  // Keypad 8 / Up",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6238,
+      "endPos": 6297
+    },
+    {
+      "content": "KEY_KP_8",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6246,
+      "endPos": 6254
+    },
+    {
+      "content": "0x60",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6274,
+      "endPos": 6278
+    },
+    {
+      "content": "  // Keypad 8 / Up",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6279,
+      "endPos": 6297
+    },
+    {
+      "content": "Keypad 8 / Up",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6284,
+      "endPos": 6297
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_9          ((uint8_t)0x61)  // Keypad 9 / PageUp",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6298,
+      "endPos": 6361
+    },
+    {
+      "content": "KEY_KP_9",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6306,
+      "endPos": 6314
+    },
+    {
+      "content": "0x61",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6334,
+      "endPos": 6338
+    },
+    {
+      "content": "  // Keypad 9 / PageUp",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6339,
+      "endPos": 6361
+    },
+    {
+      "content": "Keypad 9 / PageUp",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6344,
+      "endPos": 6361
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_0          ((uint8_t)0x62)  // Keypad 0 / Insert",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6362,
+      "endPos": 6425
+    },
+    {
+      "content": "KEY_KP_0",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6370,
+      "endPos": 6378
+    },
+    {
+      "content": "0x62",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6398,
+      "endPos": 6402
+    },
+    {
+      "content": "  // Keypad 0 / Insert",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6403,
+      "endPos": 6425
+    },
+    {
+      "content": "Keypad 0 / Insert",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6408,
+      "endPos": 6425
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_DOT        ((uint8_t)0x63)  // Keypad . / Delete",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6426,
+      "endPos": 6489
+    },
+    {
+      "content": "KEY_KP_DOT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6434,
+      "endPos": 6444
+    },
+    {
+      "content": "0x63",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6462,
+      "endPos": 6466
+    },
+    {
+      "content": "  // Keypad . / Delete",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6467,
+      "endPos": 6489
+    },
+    {
+      "content": "Keypad . / Delete",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6472,
+      "endPos": 6489
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_EQUAL      ((uint8_t)0x67)  // Keypad =",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6490,
+      "endPos": 6544
+    },
+    {
+      "content": "KEY_KP_EQUAL",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6498,
+      "endPos": 6510
+    },
+    {
+      "content": "0x67",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6526,
+      "endPos": 6530
+    },
+    {
+      "content": "  // Keypad =",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6531,
+      "endPos": 6544
+    },
+    {
+      "content": "Keypad =",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6536,
+      "endPos": 6544
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_NONUS_BACKSLASH ((uint8_t)0x64)  // Non-US \\ and | (ISO key left of Z)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6625,
+      "endPos": 6707
+    },
+    {
+      "content": "KEY_NONUS_BACKSLASH",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6633,
+      "endPos": 6652
+    },
+    {
+      "content": "0x64",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6663,
+      "endPos": 6667
+    },
+    {
+      "content": "  // Non-US \\ and | (ISO key left of Z)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6668,
+      "endPos": 6707
+    },
+    {
+      "content": "Non-US \\ and | (ISO key left of Z)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6673,
+      "endPos": 6707
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_APPLICATION   ((uint8_t)0x65)    // Application / Context menu key",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6708,
+      "endPos": 6786
+    },
+    {
+      "content": "KEY_APPLICATION",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6716,
+      "endPos": 6731
+    },
+    {
+      "content": "0x65",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6744,
+      "endPos": 6748
+    },
+    {
+      "content": "    // Application / Context menu key",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6749,
+      "endPos": 6786
+    },
+    {
+      "content": "Application / Context menu key",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6756,
+      "endPos": 6786
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_POWER         ((uint8_t)0x66)    // Keyboard Power (not System Control)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6787,
+      "endPos": 6870
+    },
+    {
+      "content": "KEY_POWER",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6795,
+      "endPos": 6804
+    },
+    {
+      "content": "0x66",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6823,
+      "endPos": 6827
+    },
+    {
+      "content": "    // Keyboard Power (not System Control)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6828,
+      "endPos": 6870
+    },
+    {
+      "content": "Keyboard Power (not System Control)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6835,
+      "endPos": 6870
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_KP_COMMA      ((uint8_t)0x85)    // Keypad comma (European numeric layouts use , instead of .)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 6871,
+      "endPos": 6977
+    },
+    {
+      "content": "KEY_KP_COMMA",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 6879,
+      "endPos": 6891
+    },
+    {
+      "content": "0x85",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 6907,
+      "endPos": 6911
+    },
+    {
+      "content": "    // Keypad comma (European numeric layouts use , instead of .)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 6912,
+      "endPos": 6977
+    },
+    {
+      "content": "Keypad comma (European numeric layouts use , instead of .)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 6919,
+      "endPos": 6977
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_INTL1         ((uint8_t)0x87)    // Japanese/Brazilian extra key (¥ / _)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 7275,
+      "endPos": 7359
+    },
+    {
+      "content": "KEY_INTL1",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 7283,
+      "endPos": 7292
+    },
+    {
+      "content": "0x87",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 7311,
+      "endPos": 7315
+    },
+    {
+      "content": "    // Japanese/Brazilian extra key (¥ / _)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 7316,
+      "endPos": 7359
+    },
+    {
+      "content": "Japanese/Brazilian extra key (¥ / _)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 7323,
+      "endPos": 7359
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_INTL2         ((uint8_t)0x88)    // Katakana/Hiragana/Romaji toggle (Japanese)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 7360,
+      "endPos": 7450
+    },
+    {
+      "content": "KEY_INTL2",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 7368,
+      "endPos": 7377
+    },
+    {
+      "content": "0x88",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 7396,
+      "endPos": 7400
+    },
+    {
+      "content": "    // Katakana/Hiragana/Romaji toggle (Japanese)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 7401,
+      "endPos": 7450
+    },
+    {
+      "content": "Katakana/Hiragana/Romaji toggle (Japanese)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 7408,
+      "endPos": 7450
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_INTL3         ((uint8_t)0x89)    // Yen sign key (Japanese)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 7451,
+      "endPos": 7522
+    },
+    {
+      "content": "KEY_INTL3",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 7459,
+      "endPos": 7468
+    },
+    {
+      "content": "0x89",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 7487,
+      "endPos": 7491
+    },
+    {
+      "content": "    // Yen sign key (Japanese)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 7492,
+      "endPos": 7522
+    },
+    {
+      "content": "Yen sign key (Japanese)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 7499,
+      "endPos": 7522
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_INTL4         ((uint8_t)0x8A)    // Henkan / Convert (Japanese IME)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 7523,
+      "endPos": 7602
+    },
+    {
+      "content": "KEY_INTL4",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 7531,
+      "endPos": 7540
+    },
+    {
+      "content": "0x8A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 7559,
+      "endPos": 7563
+    },
+    {
+      "content": "    // Henkan / Convert (Japanese IME)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 7564,
+      "endPos": 7602
+    },
+    {
+      "content": "Henkan / Convert (Japanese IME)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 7571,
+      "endPos": 7602
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_INTL5         ((uint8_t)0x8B)    // Muhenkan / Non-convert (Japanese IME)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 7603,
+      "endPos": 7688
+    },
+    {
+      "content": "KEY_INTL5",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 7611,
+      "endPos": 7620
+    },
+    {
+      "content": "0x8B",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 7639,
+      "endPos": 7643
+    },
+    {
+      "content": "    // Muhenkan / Non-convert (Japanese IME)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 7644,
+      "endPos": 7688
+    },
+    {
+      "content": "Muhenkan / Non-convert (Japanese IME)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 7651,
+      "endPos": 7688
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_INTL6         ((uint8_t)0x8C)    // PC9800 keypad comma (Japanese legacy)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 7689,
+      "endPos": 7774
+    },
+    {
+      "content": "KEY_INTL6",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 7697,
+      "endPos": 7706
+    },
+    {
+      "content": "0x8C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 7725,
+      "endPos": 7729
+    },
+    {
+      "content": "    // PC9800 keypad comma (Japanese legacy)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 7730,
+      "endPos": 7774
+    },
+    {
+      "content": "PC9800 keypad comma (Japanese legacy)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 7737,
+      "endPos": 7774
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LANG1         ((uint8_t)0x90)    // Hangul/English toggle (Korean)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 7990,
+      "endPos": 8068
+    },
+    {
+      "content": "KEY_LANG1",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 7998,
+      "endPos": 8007
+    },
+    {
+      "content": "0x90",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8026,
+      "endPos": 8030
+    },
+    {
+      "content": "    // Hangul/English toggle (Korean)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 8031,
+      "endPos": 8068
+    },
+    {
+      "content": "Hangul/English toggle (Korean)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 8038,
+      "endPos": 8068
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LANG2         ((uint8_t)0x91)    // Hanja conversion (Korean)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8069,
+      "endPos": 8142
+    },
+    {
+      "content": "KEY_LANG2",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8077,
+      "endPos": 8086
+    },
+    {
+      "content": "0x91",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8105,
+      "endPos": 8109
+    },
+    {
+      "content": "    // Hanja conversion (Korean)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 8110,
+      "endPos": 8142
+    },
+    {
+      "content": "Hanja conversion (Korean)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 8117,
+      "endPos": 8142
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LANG3         ((uint8_t)0x92)    // Katakana (Japanese)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8143,
+      "endPos": 8210
+    },
+    {
+      "content": "KEY_LANG3",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8151,
+      "endPos": 8160
+    },
+    {
+      "content": "0x92",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8179,
+      "endPos": 8183
+    },
+    {
+      "content": "    // Katakana (Japanese)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 8184,
+      "endPos": 8210
+    },
+    {
+      "content": "Katakana (Japanese)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 8191,
+      "endPos": 8210
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LANG4         ((uint8_t)0x93)    // Hiragana (Japanese)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8211,
+      "endPos": 8278
+    },
+    {
+      "content": "KEY_LANG4",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8219,
+      "endPos": 8228
+    },
+    {
+      "content": "0x93",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8247,
+      "endPos": 8251
+    },
+    {
+      "content": "    // Hiragana (Japanese)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 8252,
+      "endPos": 8278
+    },
+    {
+      "content": "Hiragana (Japanese)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 8259,
+      "endPos": 8278
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LANG5         ((uint8_t)0x94)    // Zenkaku/Hankaku fullwidth toggle (Japanese)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8279,
+      "endPos": 8370
+    },
+    {
+      "content": "KEY_LANG5",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8287,
+      "endPos": 8296
+    },
+    {
+      "content": "0x94",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8315,
+      "endPos": 8319
+    },
+    {
+      "content": "    // Zenkaku/Hankaku fullwidth toggle (Japanese)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 8320,
+      "endPos": 8370
+    },
+    {
+      "content": "Zenkaku/Hankaku fullwidth toggle (Japanese)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 8327,
+      "endPos": 8370
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LCTRL         ((uint8_t)0xE0)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8669,
+      "endPos": 8710
+    },
+    {
+      "content": "KEY_LCTRL",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8677,
+      "endPos": 8686
+    },
+    {
+      "content": "0xE0",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8705,
+      "endPos": 8709
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LSHIFT        ((uint8_t)0xE1)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8711,
+      "endPos": 8752
+    },
+    {
+      "content": "KEY_LSHIFT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8719,
+      "endPos": 8729
+    },
+    {
+      "content": "0xE1",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8747,
+      "endPos": 8751
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LALT          ((uint8_t)0xE2)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8753,
+      "endPos": 8794
+    },
+    {
+      "content": "KEY_LALT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8761,
+      "endPos": 8769
+    },
+    {
+      "content": "0xE2",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8789,
+      "endPos": 8793
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_LGUI          ((uint8_t)0xE3)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8795,
+      "endPos": 8836
+    },
+    {
+      "content": "KEY_LGUI",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8803,
+      "endPos": 8811
+    },
+    {
+      "content": "0xE3",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8831,
+      "endPos": 8835
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_RCTRL         ((uint8_t)0xE4)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8837,
+      "endPos": 8878
+    },
+    {
+      "content": "KEY_RCTRL",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8845,
+      "endPos": 8854
+    },
+    {
+      "content": "0xE4",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8873,
+      "endPos": 8877
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_RSHIFT        ((uint8_t)0xE5)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8879,
+      "endPos": 8920
+    },
+    {
+      "content": "KEY_RSHIFT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8887,
+      "endPos": 8897
+    },
+    {
+      "content": "0xE5",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8915,
+      "endPos": 8919
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_RALT          ((uint8_t)0xE6)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8921,
+      "endPos": 8962
+    },
+    {
+      "content": "KEY_RALT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8929,
+      "endPos": 8937
+    },
+    {
+      "content": "0xE6",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8957,
+      "endPos": 8961
+    }
+  ],
+  [
+    {
+      "content": "#define KEY_RGUI          ((uint8_t)0xE7)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 8963,
+      "endPos": 9004
+    },
+    {
+      "content": "KEY_RGUI",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8971,
+      "endPos": 8979
+    },
+    {
+      "content": "0xE7",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 8999,
+      "endPos": 9003
+    }
+  ]
+]

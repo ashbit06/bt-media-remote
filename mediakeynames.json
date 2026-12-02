@@ -1,0 +1,1519 @@
+[
+  [
+    {
+      "content": "#define MEDIA_PLAY                  ((uint16_t)0x00B0)  // Play",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 0,
+      "endPos": 63
+    },
+    {
+      "content": "MEDIA_PLAY",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 8,
+      "endPos": 18
+    },
+    {
+      "content": "0x00B0",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 47,
+      "endPos": 53
+    },
+    {
+      "content": "  // Play",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 54,
+      "endPos": 63
+    },
+    {
+      "content": "Play",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 59,
+      "endPos": 63
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_PAUSE                 ((uint16_t)0x00B1)  // Pause",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 64,
+      "endPos": 128
+    },
+    {
+      "content": "MEDIA_PAUSE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 72,
+      "endPos": 83
+    },
+    {
+      "content": "0x00B1",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 111,
+      "endPos": 117
+    },
+    {
+      "content": "  // Pause",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 118,
+      "endPos": 128
+    },
+    {
+      "content": "Pause",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 123,
+      "endPos": 128
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_RECORD                ((uint16_t)0x00B2)  // Record",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 129,
+      "endPos": 194
+    },
+    {
+      "content": "MEDIA_RECORD",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 137,
+      "endPos": 149
+    },
+    {
+      "content": "0x00B2",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 176,
+      "endPos": 182
+    },
+    {
+      "content": "  // Record",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 183,
+      "endPos": 194
+    },
+    {
+      "content": "Record",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 188,
+      "endPos": 194
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_FAST_FORWARD          ((uint16_t)0x00B3)  // Fast Forward",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 195,
+      "endPos": 266
+    },
+    {
+      "content": "MEDIA_FAST_FORWARD",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 203,
+      "endPos": 221
+    },
+    {
+      "content": "0x00B3",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 242,
+      "endPos": 248
+    },
+    {
+      "content": "  // Fast Forward",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 249,
+      "endPos": 266
+    },
+    {
+      "content": "Fast Forward",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 254,
+      "endPos": 266
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_REWIND                ((uint16_t)0x00B4)  // Rewind",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 267,
+      "endPos": 332
+    },
+    {
+      "content": "MEDIA_REWIND",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 275,
+      "endPos": 287
+    },
+    {
+      "content": "0x00B4",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 314,
+      "endPos": 320
+    },
+    {
+      "content": "  // Rewind",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 321,
+      "endPos": 332
+    },
+    {
+      "content": "Rewind",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 326,
+      "endPos": 332
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_NEXT_TRACK            ((uint16_t)0x00B5)  // Scan Next Track",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 333,
+      "endPos": 407
+    },
+    {
+      "content": "MEDIA_NEXT_TRACK",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 341,
+      "endPos": 357
+    },
+    {
+      "content": "0x00B5",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 380,
+      "endPos": 386
+    },
+    {
+      "content": "  // Scan Next Track",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 387,
+      "endPos": 407
+    },
+    {
+      "content": "Scan Next Track",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 392,
+      "endPos": 407
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_PREV_TRACK            ((uint16_t)0x00B6)  // Scan Previous Track",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 408,
+      "endPos": 486
+    },
+    {
+      "content": "MEDIA_PREV_TRACK",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 416,
+      "endPos": 432
+    },
+    {
+      "content": "0x00B6",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 455,
+      "endPos": 461
+    },
+    {
+      "content": "  // Scan Previous Track",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 462,
+      "endPos": 486
+    },
+    {
+      "content": "Scan Previous Track",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 467,
+      "endPos": 486
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_STOP                  ((uint16_t)0x00B7)  // Stop",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 487,
+      "endPos": 550
+    },
+    {
+      "content": "MEDIA_STOP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 495,
+      "endPos": 505
+    },
+    {
+      "content": "0x00B7",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 534,
+      "endPos": 540
+    },
+    {
+      "content": "  // Stop",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 541,
+      "endPos": 550
+    },
+    {
+      "content": "Stop",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 546,
+      "endPos": 550
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_EJECT                 ((uint16_t)0x00B8)  // Eject",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 551,
+      "endPos": 615
+    },
+    {
+      "content": "MEDIA_EJECT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 559,
+      "endPos": 570
+    },
+    {
+      "content": "0x00B8",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 598,
+      "endPos": 604
+    },
+    {
+      "content": "  // Eject",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 605,
+      "endPos": 615
+    },
+    {
+      "content": "Eject",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 610,
+      "endPos": 615
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_RANDOM_PLAY           ((uint16_t)0x00B9)  // Random Play (shuffle)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 616,
+      "endPos": 696
+    },
+    {
+      "content": "MEDIA_RANDOM_PLAY",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 624,
+      "endPos": 641
+    },
+    {
+      "content": "0x00B9",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 663,
+      "endPos": 669
+    },
+    {
+      "content": "  // Random Play (shuffle)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 670,
+      "endPos": 696
+    },
+    {
+      "content": "Random Play (shuffle)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 675,
+      "endPos": 696
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_PLAY_PAUSE            ((uint16_t)0x00CD)  // Play/Pause toggle (most common)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 697,
+      "endPos": 787
+    },
+    {
+      "content": "MEDIA_PLAY_PAUSE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 705,
+      "endPos": 721
+    },
+    {
+      "content": "0x00CD",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 744,
+      "endPos": 750
+    },
+    {
+      "content": "  // Play/Pause toggle (most common)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 751,
+      "endPos": 787
+    },
+    {
+      "content": "Play/Pause toggle (most common)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 756,
+      "endPos": 787
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_PLAY_SKIP             ((uint16_t)0x00CE)  // Play Skip",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 788,
+      "endPos": 856
+    },
+    {
+      "content": "MEDIA_PLAY_SKIP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 796,
+      "endPos": 811
+    },
+    {
+      "content": "0x00CE",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 835,
+      "endPos": 841
+    },
+    {
+      "content": "  // Play Skip",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 842,
+      "endPos": 856
+    },
+    {
+      "content": "Play Skip",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 847,
+      "endPos": 856
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_MUTE                  ((uint16_t)0x00E2)  // Mute",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 937,
+      "endPos": 1000
+    },
+    {
+      "content": "MEDIA_MUTE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 945,
+      "endPos": 955
+    },
+    {
+      "content": "0x00E2",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 984,
+      "endPos": 990
+    },
+    {
+      "content": "  // Mute",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 991,
+      "endPos": 1000
+    },
+    {
+      "content": "Mute",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 996,
+      "endPos": 1000
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BASS_BOOST            ((uint16_t)0x00E5)  // Bass Boost",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1001,
+      "endPos": 1070
+    },
+    {
+      "content": "MEDIA_BASS_BOOST",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1009,
+      "endPos": 1025
+    },
+    {
+      "content": "0x00E5",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1048,
+      "endPos": 1054
+    },
+    {
+      "content": "  // Bass Boost",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1055,
+      "endPos": 1070
+    },
+    {
+      "content": "Bass Boost",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1060,
+      "endPos": 1070
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_VOLUME_UP             ((uint16_t)0x00E9)  // Volume Increment",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1071,
+      "endPos": 1146
+    },
+    {
+      "content": "MEDIA_VOLUME_UP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1079,
+      "endPos": 1094
+    },
+    {
+      "content": "0x00E9",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1118,
+      "endPos": 1124
+    },
+    {
+      "content": "  // Volume Increment",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1125,
+      "endPos": 1146
+    },
+    {
+      "content": "Volume Increment",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1130,
+      "endPos": 1146
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_VOLUME_DOWN           ((uint16_t)0x00EA)  // Volume Decrement",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1147,
+      "endPos": 1222
+    },
+    {
+      "content": "MEDIA_VOLUME_DOWN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1155,
+      "endPos": 1172
+    },
+    {
+      "content": "0x00EA",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1194,
+      "endPos": 1200
+    },
+    {
+      "content": "  // Volume Decrement",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1201,
+      "endPos": 1222
+    },
+    {
+      "content": "Volume Decrement",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1206,
+      "endPos": 1222
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BASS_UP               ((uint16_t)0x0152)  // Bass Increment",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1223,
+      "endPos": 1296
+    },
+    {
+      "content": "MEDIA_BASS_UP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1231,
+      "endPos": 1244
+    },
+    {
+      "content": "0x0152",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1270,
+      "endPos": 1276
+    },
+    {
+      "content": "  // Bass Increment",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1277,
+      "endPos": 1296
+    },
+    {
+      "content": "Bass Increment",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1282,
+      "endPos": 1296
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BASS_DOWN             ((uint16_t)0x0153)  // Bass Decrement",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1297,
+      "endPos": 1370
+    },
+    {
+      "content": "MEDIA_BASS_DOWN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1305,
+      "endPos": 1320
+    },
+    {
+      "content": "0x0153",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1344,
+      "endPos": 1350
+    },
+    {
+      "content": "  // Bass Decrement",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1351,
+      "endPos": 1370
+    },
+    {
+      "content": "Bass Decrement",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1356,
+      "endPos": 1370
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_TREBLE_UP             ((uint16_t)0x0154)  // Treble Increment",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1371,
+      "endPos": 1446
+    },
+    {
+      "content": "MEDIA_TREBLE_UP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1379,
+      "endPos": 1394
+    },
+    {
+      "content": "0x0154",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1418,
+      "endPos": 1424
+    },
+    {
+      "content": "  // Treble Increment",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1425,
+      "endPos": 1446
+    },
+    {
+      "content": "Treble Increment",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1430,
+      "endPos": 1446
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_TREBLE_DOWN           ((uint16_t)0x0155)  // Treble Decrement",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1447,
+      "endPos": 1522
+    },
+    {
+      "content": "MEDIA_TREBLE_DOWN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1455,
+      "endPos": 1472
+    },
+    {
+      "content": "0x0155",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1494,
+      "endPos": 1500
+    },
+    {
+      "content": "  // Treble Decrement",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1501,
+      "endPos": 1522
+    },
+    {
+      "content": "Treble Decrement",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1506,
+      "endPos": 1522
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BRIGHTNESS_UP         ((uint16_t)0x006F)  // Display Brightness Increment",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1603,
+      "endPos": 1690
+    },
+    {
+      "content": "MEDIA_BRIGHTNESS_UP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1611,
+      "endPos": 1630
+    },
+    {
+      "content": "0x006F",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1650,
+      "endPos": 1656
+    },
+    {
+      "content": "  // Display Brightness Increment",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1657,
+      "endPos": 1690
+    },
+    {
+      "content": "Display Brightness Increment",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1662,
+      "endPos": 1690
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BRIGHTNESS_DOWN       ((uint16_t)0x0070)  // Display Brightness Decrement",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1691,
+      "endPos": 1778
+    },
+    {
+      "content": "MEDIA_BRIGHTNESS_DOWN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1699,
+      "endPos": 1720
+    },
+    {
+      "content": "0x0070",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1738,
+      "endPos": 1744
+    },
+    {
+      "content": "  // Display Brightness Decrement",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1745,
+      "endPos": 1778
+    },
+    {
+      "content": "Display Brightness Decrement",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1750,
+      "endPos": 1778
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_DISPLAY_BACKLIGHT     ((uint16_t)0x007A)  // Display Backlight toggle",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1779,
+      "endPos": 1862
+    },
+    {
+      "content": "MEDIA_DISPLAY_BACKLIGHT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1787,
+      "endPos": 1810
+    },
+    {
+      "content": "0x007A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1826,
+      "endPos": 1832
+    },
+    {
+      "content": "  // Display Backlight toggle",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1833,
+      "endPos": 1862
+    },
+    {
+      "content": "Display Backlight toggle",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 1838,
+      "endPos": 1862
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_KBD_BACKLIGHT_DOWN    ((uint16_t)0x0078)  // Keyboard Backlight Decrement",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 1943,
+      "endPos": 2030
+    },
+    {
+      "content": "MEDIA_KBD_BACKLIGHT_DOWN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 1951,
+      "endPos": 1975
+    },
+    {
+      "content": "0x0078",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 1990,
+      "endPos": 1996
+    },
+    {
+      "content": "  // Keyboard Backlight Decrement",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 1997,
+      "endPos": 2030
+    },
+    {
+      "content": "Keyboard Backlight Decrement",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2002,
+      "endPos": 2030
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_KBD_BACKLIGHT_UP      ((uint16_t)0x0079)  // Keyboard Backlight Increment",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2031,
+      "endPos": 2118
+    },
+    {
+      "content": "MEDIA_KBD_BACKLIGHT_UP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2039,
+      "endPos": 2061
+    },
+    {
+      "content": "0x0079",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2078,
+      "endPos": 2084
+    },
+    {
+      "content": "  // Keyboard Backlight Increment",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2085,
+      "endPos": 2118
+    },
+    {
+      "content": "Keyboard Backlight Increment",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2090,
+      "endPos": 2118
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_KBD_BACKLIGHT_TOGGLE  ((uint16_t)0x007C)  // Keyboard Backlight OOC toggle",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2119,
+      "endPos": 2207
+    },
+    {
+      "content": "MEDIA_KBD_BACKLIGHT_TOGGLE",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2127,
+      "endPos": 2153
+    },
+    {
+      "content": "0x007C",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2166,
+      "endPos": 2172
+    },
+    {
+      "content": "  // Keyboard Backlight OOC toggle",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2173,
+      "endPos": 2207
+    },
+    {
+      "content": "Keyboard Backlight OOC toggle",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2178,
+      "endPos": 2207
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_MEDIA_SELECT          ((uint16_t)0x0183)  // Launch Media Select / Player",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2288,
+      "endPos": 2375
+    },
+    {
+      "content": "MEDIA_MEDIA_SELECT",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2296,
+      "endPos": 2314
+    },
+    {
+      "content": "0x0183",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2335,
+      "endPos": 2341
+    },
+    {
+      "content": "  // Launch Media Select / Player",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2342,
+      "endPos": 2375
+    },
+    {
+      "content": "Launch Media Select / Player",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2347,
+      "endPos": 2375
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_MAIL                  ((uint16_t)0x018A)  // Launch Mail client",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2376,
+      "endPos": 2453
+    },
+    {
+      "content": "MEDIA_MAIL",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2384,
+      "endPos": 2394
+    },
+    {
+      "content": "0x018A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2423,
+      "endPos": 2429
+    },
+    {
+      "content": "  // Launch Mail client",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2430,
+      "endPos": 2453
+    },
+    {
+      "content": "Launch Mail client",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2435,
+      "endPos": 2453
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_CALCULATOR            ((uint16_t)0x0192)  // Launch Calculator",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2454,
+      "endPos": 2530
+    },
+    {
+      "content": "MEDIA_CALCULATOR",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2462,
+      "endPos": 2478
+    },
+    {
+      "content": "0x0192",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2501,
+      "endPos": 2507
+    },
+    {
+      "content": "  // Launch Calculator",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2508,
+      "endPos": 2530
+    },
+    {
+      "content": "Launch Calculator",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2513,
+      "endPos": 2530
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_FILE_EXPLORER         ((uint16_t)0x0194)  // Launch File Browser / Explorer",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2531,
+      "endPos": 2620
+    },
+    {
+      "content": "MEDIA_FILE_EXPLORER",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2539,
+      "endPos": 2558
+    },
+    {
+      "content": "0x0194",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2578,
+      "endPos": 2584
+    },
+    {
+      "content": "  // Launch File Browser / Explorer",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2585,
+      "endPos": 2620
+    },
+    {
+      "content": "Launch File Browser / Explorer",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2590,
+      "endPos": 2620
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_SCREENSAVER           ((uint16_t)0x019E)  // Launch Screen Saver",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2621,
+      "endPos": 2699
+    },
+    {
+      "content": "MEDIA_SCREENSAVER",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2629,
+      "endPos": 2646
+    },
+    {
+      "content": "0x019E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2668,
+      "endPos": 2674
+    },
+    {
+      "content": "  // Launch Screen Saver",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2675,
+      "endPos": 2699
+    },
+    {
+      "content": "Launch Screen Saver",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2680,
+      "endPos": 2699
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_TASK_MANAGER          ((uint16_t)0x01A6)  // Launch Task Manager",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2700,
+      "endPos": 2778
+    },
+    {
+      "content": "MEDIA_TASK_MANAGER",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2708,
+      "endPos": 2726
+    },
+    {
+      "content": "0x01A6",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2747,
+      "endPos": 2753
+    },
+    {
+      "content": "  // Launch Task Manager",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2754,
+      "endPos": 2778
+    },
+    {
+      "content": "Launch Task Manager",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2759,
+      "endPos": 2778
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BROWSER_SEARCH        ((uint16_t)0x0221)  // AC Search",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2858,
+      "endPos": 2926
+    },
+    {
+      "content": "MEDIA_BROWSER_SEARCH",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2866,
+      "endPos": 2886
+    },
+    {
+      "content": "0x0221",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2905,
+      "endPos": 2911
+    },
+    {
+      "content": "  // AC Search",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2912,
+      "endPos": 2926
+    },
+    {
+      "content": "AC Search",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2917,
+      "endPos": 2926
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BROWSER_HOME          ((uint16_t)0x0223)  // AC Home",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2927,
+      "endPos": 2993
+    },
+    {
+      "content": "MEDIA_BROWSER_HOME",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 2935,
+      "endPos": 2953
+    },
+    {
+      "content": "0x0223",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 2974,
+      "endPos": 2980
+    },
+    {
+      "content": "  // AC Home",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 2981,
+      "endPos": 2993
+    },
+    {
+      "content": "AC Home",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 2986,
+      "endPos": 2993
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BROWSER_BACK          ((uint16_t)0x0224)  // AC Back",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 2994,
+      "endPos": 3060
+    },
+    {
+      "content": "MEDIA_BROWSER_BACK",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3002,
+      "endPos": 3020
+    },
+    {
+      "content": "0x0224",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3041,
+      "endPos": 3047
+    },
+    {
+      "content": "  // AC Back",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3048,
+      "endPos": 3060
+    },
+    {
+      "content": "AC Back",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3053,
+      "endPos": 3060
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BROWSER_FORWARD       ((uint16_t)0x0225)  // AC Forward",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3061,
+      "endPos": 3130
+    },
+    {
+      "content": "MEDIA_BROWSER_FORWARD",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3069,
+      "endPos": 3090
+    },
+    {
+      "content": "0x0225",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3108,
+      "endPos": 3114
+    },
+    {
+      "content": "  // AC Forward",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3115,
+      "endPos": 3130
+    },
+    {
+      "content": "AC Forward",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3120,
+      "endPos": 3130
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BROWSER_STOP          ((uint16_t)0x0226)  // AC Stop",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3131,
+      "endPos": 3197
+    },
+    {
+      "content": "MEDIA_BROWSER_STOP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3139,
+      "endPos": 3157
+    },
+    {
+      "content": "0x0226",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3178,
+      "endPos": 3184
+    },
+    {
+      "content": "  // AC Stop",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3185,
+      "endPos": 3197
+    },
+    {
+      "content": "AC Stop",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3190,
+      "endPos": 3197
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BROWSER_REFRESH       ((uint16_t)0x0227)  // AC Refresh",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3198,
+      "endPos": 3267
+    },
+    {
+      "content": "MEDIA_BROWSER_REFRESH",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3206,
+      "endPos": 3227
+    },
+    {
+      "content": "0x0227",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3245,
+      "endPos": 3251
+    },
+    {
+      "content": "  // AC Refresh",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3252,
+      "endPos": 3267
+    },
+    {
+      "content": "AC Refresh",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3257,
+      "endPos": 3267
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_BROWSER_BOOKMARKS     ((uint16_t)0x022A)  // AC Bookmarks / Favorites",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3268,
+      "endPos": 3351
+    },
+    {
+      "content": "MEDIA_BROWSER_BOOKMARKS",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3276,
+      "endPos": 3299
+    },
+    {
+      "content": "0x022A",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3315,
+      "endPos": 3321
+    },
+    {
+      "content": "  // AC Bookmarks / Favorites",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3322,
+      "endPos": 3351
+    },
+    {
+      "content": "AC Bookmarks / Favorites",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3327,
+      "endPos": 3351
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_SLEEP                 ((uint16_t)0x0032)  // Sleep",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3432,
+      "endPos": 3496
+    },
+    {
+      "content": "MEDIA_SLEEP",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3440,
+      "endPos": 3451
+    },
+    {
+      "content": "0x0032",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3479,
+      "endPos": 3485
+    },
+    {
+      "content": "  // Sleep",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3486,
+      "endPos": 3496
+    },
+    {
+      "content": "Sleep",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3491,
+      "endPos": 3496
+    }
+  ],
+  [
+    {
+      "content": "#define MEDIA_LOCK_SCREEN           ((uint16_t)0x019E)  // AL Screen Saver (OS-dependent behaviour)",
+      "groupNum": 0,
+      "groupName": null,
+      "startPos": 3733,
+      "endPos": 3832
+    },
+    {
+      "content": "MEDIA_LOCK_SCREEN",
+      "groupNum": 1,
+      "groupName": null,
+      "startPos": 3741,
+      "endPos": 3758
+    },
+    {
+      "content": "0x019E",
+      "groupNum": 2,
+      "groupName": null,
+      "startPos": 3780,
+      "endPos": 3786
+    },
+    {
+      "content": "  // AL Screen Saver (OS-dependent behaviour)",
+      "groupNum": 3,
+      "groupName": null,
+      "startPos": 3787,
+      "endPos": 3832
+    },
+    {
+      "content": "AL Screen Saver (OS-dependent behaviour)",
+      "groupNum": 4,
+      "groupName": null,
+      "startPos": 3792,
+      "endPos": 3832
+    }
+  ]
+]
