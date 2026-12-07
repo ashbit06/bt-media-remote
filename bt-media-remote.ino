@@ -256,7 +256,7 @@ void loop() {
         uint16_t value = static_cast<uint16_t>(command.substring(sep+1).toInt());
         setButtonPref(name, value);
       }
-    } 
+    }
     else Serial.println("ERROR unknown command");
     delay(2000);
   } else if (keyboard.isConnected()) {
