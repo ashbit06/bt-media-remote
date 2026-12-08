@@ -40,7 +40,7 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"bt-media-remote_8ino.html"
+"app_8js.html"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

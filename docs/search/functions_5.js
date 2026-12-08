@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['writergb_0',['writeRGB',['../bt-media-remote_8ino.html#a8249a19e574c440c6edccb3ecacb7e91',1,'bt-media-remote.ino']]]
+  ['readlines_0',['readLines',['../app_8js.html#a3c27ef3d49ae54e8864d1c791c4091fe',1,'app.js']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['tapmappedbutton_0',['tapMappedButton',['../bt-media-remote_8ino.html#a17981a898367d977e394d81f18d10531',1,'bt-media-remote.ino']]]
+  ['keyboard_0',['keyboard',['../bt-media-remote_8ino.html#aaccd00e2c1a8312f7d62d59382ddd5e1',1,'bt-media-remote.ino']]]
 ];

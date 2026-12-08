@@ -4,12 +4,12 @@ PROJECT_NAME           = "Bluetooth Media Remote"
 OUTPUT_DIRECTORY       = docs
 HTML_OUTPUT            = .
 
-INPUT                  = bt-media-remote.ino README.md
+INPUT                  = bt-media-remote.ino  app.js README.md
 USE_MDFILE_AS_MAINPAGE = README.md
 
 # doxygen doesn't know about .ino files, it's just c++
-FILE_PATTERNS          = *.ino *.md
-EXTENSION_MAPPING      = ino=C++
+FILE_PATTERNS          = *.ino *.js *.md
+EXTENSION_MAPPING      = ino=C++ js=JavaScript
 
 # first sentence of a comment becomes the summary
 JAVADOC_AUTOBRIEF      = YES

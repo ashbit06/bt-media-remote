@@ -6,11 +6,13 @@
   </head>
   <body>
     <h1>Bluetooth Media Remote</h1>
-    <p><a href="/docs">docs</a></p>
+    <p><a href="docs/">docs</a></p>
 
+    <!-- onclick functions for connecting, loading, and saving settings -->
     <button id="connect" onclick="connect()">Connect</button>
-    <button id="load" onclick="load()" disabled>Load settings</button>
+    <button id="load" onclick="load()" disabled>Load settings</button> 
     <button id="save" onclick="save()" disabled>Save</button>
+    <!-- app.js fills this with dropdowns for each button -->
     <div id="buttons"></div>
 
     <h2>Bluetooth test</h2>
@@ -18,6 +20,7 @@
     <p id="instructions"></p>
     <pre id="results"></pre>
 
+    <!-- app.js writes messages to the log box -->
     <h2>Messages</h2>
     <pre id="log"></pre>
 
