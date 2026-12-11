@@ -34,9 +34,9 @@ enum {
   SKIP_BACKWARD = 4,
   VOLUME_UP = 5,
   VOLUME_DOWN = 6,
-  LED_R = A1,
-  LED_G = A2,
-  LED_B = A3
+  LED_R = LED_RED,
+  LED_G = LED_GREEN,
+  LED_B = LED_BLUE
 };
 
 /** extra variable for detecting the moment when we are connected. */
@@ -94,9 +94,9 @@ uint32_t button1PressedAt, button2PressedAt, button3PressedAt, button4PressedAt,
 
 /** set the led color. */
 void writeRGB(bool r, bool g, bool b) {
-  analogWrite(LEDR, r);
-  analogWrite(LEDG, g);
-  analogWrite(LEDB, b);
+  digitalWrite(LEDR, !r);
+  digitalWrite(LEDG, !g);
+  digitalWrite(LEDB, !b);
 }
 
 /**
@@ -207,7 +207,7 @@ void setup() {
   keyboard.begin();
   Serial.println("bluetooth ready");
   writeRGB(LOW, HIGH, LOW);
-  delay(5000);
+  delay(2000);
 }
 
 /** read the buttons and send keys, or look for a device. */
@@ -267,10 +267,11 @@ void loop() {
         writeRGB(LOW, LOW, LOW);
         delay(125);
       }
-      writeRGB(HIGH, HIGH, HIGH);
       connected = 1;
       delay(500);
     }
+
+    writeRGB(HIGH, HIGH, HIGH);
 
     // print button states for debugging
     char buffer[32];
@@ -292,36 +293,36 @@ void loop() {
       mode = !mode;
       Serial.printf("switched mode to %d\n", mode);
       for (int i = 0; i < 4; i++) {
-        writeRGB(HIGH, HIGH, LOW);
-        delay(250);
+        writeRGB(LOW, HIGH, LOW);
+        delay(125);
         writeRGB(LOW, LOW, LOW);
-        delay(250);
+        delay(125);
       }
     } else if (button1State) {  // play/pause
       if (button1Held == 0)
         tapMappedButton(button1[mode], mode);
       else if (button1Held > 1000)
-        tapMappedButton(button1[mode], mode, 0, 500);
+        tapMappedButton(button1[mode], mode, 0, mode ? 100 : 500);
     } else if (button2State) {  // skip forward
       if (button2Held == 0)
         tapMappedButton(button2[mode], mode);
       else if (button2Held > 1000)
-        tapMappedButton(button2[mode], mode, 0, 500);
+        tapMappedButton(button2[mode], mode, 0, mode ? 100 : 500);
     } else if (button3State) {  // skip backward
       if (button3Held == 0)
         tapMappedButton(button3[mode], mode);
       else if (button3Held > 1000)
-        tapMappedButton(button3[mode], mode, 0, 500);
+        tapMappedButton(button3[mode], mode, 0, mode ? 100 : 500);
     } else if (button4State) {  // volume up
       if (button4Held == 0)
         tapMappedButton(button4[mode], mode);
       else if (button4Held > 250)
-        tapMappedButton(button4[mode], mode, 0, 200);
+        tapMappedButton(button4[mode], mode, 0, mode ? 100 : 200);
     } else if (button5State) {  // volume down
       if (button5Held == 0)
         tapMappedButton(button5[mode], mode);
       else if (button5Held > 250)
-        tapMappedButton(button5[mode], mode, 0, 200);
+        tapMappedButton(button5[mode], mode, 0, mode ? 100 : 200);
     }
   } else {
     // just disconnected
