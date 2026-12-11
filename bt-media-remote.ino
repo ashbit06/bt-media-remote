@@ -153,6 +153,17 @@ int setButtonPref(String name, uint16_t keyCode) {
  */
 void tapMappedButton(uint16_t keyCode, int profile, uint16_t delayMs = 0,
                      uint16_t keyGap = 0) {
+    Serial.printf("[send] mode=%d key=0x%04X (%u)\n", profile, keyCode, keyCode);
+
+    // print button states for debugging
+    char buffer[32];
+    snprintf(buffer, sizeof(buffer), "%d %d %d %d %d    mode %d",
+             button1State, button3State, button2State, button4State,
+             button5State, mode);
+    //              1 2 3 4 5
+    Serial.println("P < > + -");
+    Serial.println(buffer);
+
   if (profile == 0) {
     keyboard.tap(keyCode, delayMs, keyGap);
   } else {
@@ -202,9 +213,10 @@ void setup() {
   pinMode(LED_B, OUTPUT);
 
   // initialize bluetooth keyboard
-  keyboard.setTapDelay(50);
-  keyboard.setKeyGap(50);
+  keyboard.setTapDelay(0);
+  keyboard.setKeyGap(250);
   keyboard.begin();
+  keyboard.setLogLevel(HIDLogLevel::Verbose);
   Serial.println("bluetooth ready");
   writeRGB(LOW, HIGH, LOW);
   delay(2000);
@@ -252,6 +264,7 @@ void loop() {
         String name = command.substring(4, sep);
         uint16_t value = static_cast<uint16_t>(command.substring(sep+1).toInt());
         if (setButtonPref(name, value) > 0) Serial.printf("set key %s to %d\n", name, value);
+        else Serial.println("invalid arguments");
       }
     }
     else Serial.println("ERROR unknown command");
@@ -273,15 +286,6 @@ void loop() {
 
     writeRGB(HIGH, HIGH, HIGH);
 
-    // print button states for debugging
-    char buffer[32];
-    snprintf(buffer, sizeof(buffer), "%d %d %d %d %d    mode %d",
-             button1State, button3State, button2State, button4State,
-             button5State, mode);
-    //              1 2 3 4 5
-    Serial.println("P < > + -");
-    Serial.println(buffer);
-
     // pairing -- only play & volume up buttons pressed for 5 seconds
     // everything else -- tap once, if held longer than 750ms keep tapping
     if (button1State && button4State && button1Held > 5000 &&
@@ -291,6 +295,8 @@ void loop() {
       keyboard.clearBonds();
     } else if (button1State && button5State && !(button1LastState && button5LastState)) {  // mode switch
       mode = !mode;
+      keyboard.setKeyGap(mode ? 250 : 50);
+
       Serial.printf("switched mode to %d\n", mode);
       for (int i = 0; i < 4; i++) {
         writeRGB(LOW, HIGH, LOW);
@@ -307,12 +313,12 @@ void loop() {
       if (button2Held == 0)
         tapMappedButton(button2[mode], mode);
       else if (button2Held > 1000)
-        tapMappedButton(button2[mode], mode, 0, mode ? 100 : 500);
+        tapMappedButton(button2[mode], mode, 0, mode ? 100 : 1000);
     } else if (button3State) {  // skip backward
       if (button3Held == 0)
         tapMappedButton(button3[mode], mode);
       else if (button3Held > 1000)
-        tapMappedButton(button3[mode], mode, 0, mode ? 100 : 500);
+        tapMappedButton(button3[mode], mode, 0, mode ? 100 : 1000);
     } else if (button4State) {  // volume up
       if (button4Held == 0)
         tapMappedButton(button4[mode], mode);
@@ -347,5 +353,5 @@ void loop() {
   button4LastState = button4State;
   button5LastState = button5State;
 
-  keyboard.releaseAll();
+  // keyboard.releaseAll();
 }
