@@ -22,7 +22,7 @@
 #include <cstdio>
 
 /** bluetooth keyboard with its name, manufacturer, and battery level. */
-HijelHID_BLEKeyboard keyboard("bt-remote", "group 4", 100);
+HijelHID_BLEKeyboard keyboard("bt-remote", "group 4");
 
 /** preferences, storing the button configs*/
 Preferences prefs;
@@ -34,8 +34,6 @@ enum {
   SKIP_BACKWARD = 4,
   VOLUME_UP = 5,
   VOLUME_DOWN = 6,
-  MODE_SWITCH = 7,
-  BAT = A0,
   LED_R = A1,
   LED_G = A2,
   LED_B = A3
@@ -44,8 +42,10 @@ enum {
 /** extra variable for detecting the moment when we are connected. */
 int connected = 0;
 
-/** current state of the mode switch */
-int modeSwitch = 0;
+/** current mode */
+int mode = 0;
+
+/** tracks when the mode was switched */
 
 /**
  * @name button mappings
@@ -165,7 +165,7 @@ void setup() {
   // initialize serial, disable when not connected to usb
   // otherwise it gets stuck here
   Serial.begin(115200);
-  while (!Serial) {}
+  // while (!Serial) {}
   delay(100);
 
   // initialize preferences
@@ -196,8 +196,6 @@ void setup() {
   pinMode(SKIP_BACKWARD, INPUT_PULLDOWN);
   pinMode(VOLUME_UP, INPUT_PULLDOWN);
   pinMode(VOLUME_DOWN, INPUT_PULLDOWN);
-  pinMode(MODE_SWITCH, INPUT_PULLDOWN);
-  pinMode(BAT, INPUT);
 
   pinMode(LED_R, OUTPUT);
   pinMode(LED_G, OUTPUT);
@@ -221,7 +219,6 @@ void loop() {
   button3State = digitalRead(SKIP_BACKWARD);
   button4State = digitalRead(VOLUME_UP);
   button5State = digitalRead(VOLUME_DOWN);
-  modeSwitch = LOW;  // digitalRead(MODE_SWITCH);
 
   // update how long each button has been held
   updateButtonHeld(button1State, button1LastState, now,
@@ -242,19 +239,19 @@ void loop() {
     String command = Serial.readStringUntil('\n');
     command.trim();
 
-    if (command == "GET") {
+    if (command == "GET") {  // print current button settings
       Serial.printf("button1=%d,%d\n", prefs.getInt("button01", MEDIA_PLAY_PAUSE), prefs.getInt("button11", KEY_RETURN));
       Serial.printf("button2=%d,%d\n", prefs.getInt("button02", MEDIA_NEXT_TRACK), prefs.getInt("button12", KEY_RIGHT));
       Serial.printf("button3=%d,%d\n", prefs.getInt("button03", MEDIA_PREV_TRACK), prefs.getInt("button13", KEY_LEFT));
       Serial.printf("button4=%d,%d\n", prefs.getInt("button04", MEDIA_VOLUME_UP), prefs.getInt("button14", KEY_UP));
       Serial.printf("button5=%d,%d\n", prefs.getInt("button05", MEDIA_VOLUME_DOWN), prefs.getInt("button15", KEY_DOWN));
       Serial.println("OK");
-    } else if (command.startsWith("SET ")) {
+    } else if (command.startsWith("SET ")) {  // set a button to a key
       int sep = command.indexOf(' ', 4);
       if (sep != -1) {
         String name = command.substring(4, sep);
         uint16_t value = static_cast<uint16_t>(command.substring(sep+1).toInt());
-        setButtonPref(name, value);
+        if (setButtonPref(name, value) > 0) Serial.printf("set key %s to %d\n", name, value);
       }
     }
     else Serial.println("ERROR unknown command");
@@ -279,7 +276,8 @@ void loop() {
     char buffer[32];
     snprintf(buffer, sizeof(buffer), "%d %d %d %d %d    mode %d",
              button1State, button3State, button2State, button4State,
-             button5State, modeSwitch);
+             button5State, mode);
+    //              1 2 3 4 5
     Serial.println("P < > + -");
     Serial.println(buffer);
 
@@ -290,37 +288,40 @@ void loop() {
         !(button2State || button3State || button5State)) {
       Serial.println("start pairing mode");
       keyboard.clearBonds();
+    } else if (button1State && button5State && !(button1LastState && button5LastState)) {  // mode switch
+      mode = !mode;
+      Serial.printf("switched mode to %d\n", mode);
+      for (int i = 0; i < 4; i++) {
+        writeRGB(HIGH, HIGH, LOW);
+        delay(250);
+        writeRGB(LOW, LOW, LOW);
+        delay(250);
+      }
     } else if (button1State) {  // play/pause
       if (button1Held == 0)
-        tapMappedButton(button1[modeSwitch], modeSwitch);
+        tapMappedButton(button1[mode], mode);
       else if (button1Held > 1000)
-        tapMappedButton(button1[modeSwitch], modeSwitch, 0, 500);
+        tapMappedButton(button1[mode], mode, 0, 500);
     } else if (button2State) {  // skip forward
       if (button2Held == 0)
-        tapMappedButton(button2[modeSwitch], modeSwitch);
+        tapMappedButton(button2[mode], mode);
       else if (button2Held > 1000)
-        tapMappedButton(button2[modeSwitch], modeSwitch, 0, 500);
+        tapMappedButton(button2[mode], mode, 0, 500);
     } else if (button3State) {  // skip backward
       if (button3Held == 0)
-        tapMappedButton(button3[modeSwitch], modeSwitch);
+        tapMappedButton(button3[mode], mode);
       else if (button3Held > 1000)
-        tapMappedButton(button3[modeSwitch], modeSwitch, 0, 500);
+        tapMappedButton(button3[mode], mode, 0, 500);
     } else if (button4State) {  // volume up
       if (button4Held == 0)
-        tapMappedButton(button4[modeSwitch], modeSwitch);
+        tapMappedButton(button4[mode], mode);
       else if (button4Held > 250)
-        tapMappedButton(button4[modeSwitch], modeSwitch, 0, 200);
+        tapMappedButton(button4[mode], mode, 0, 200);
     } else if (button5State) {  // volume down
       if (button5Held == 0)
-        tapMappedButton(button5[modeSwitch], modeSwitch);
+        tapMappedButton(button5[mode], mode);
       else if (button5Held > 250)
-        tapMappedButton(button5[modeSwitch], modeSwitch, 0, 200);
-    }
-
-    // update battery level every 5 seconds
-    if (now % 5000 == 0) {
-      keyboard.setBatteryLevel(analogRead(BAT));
-      // TODO(ashbit06): use an actual battery percentage calculation
+        tapMappedButton(button5[mode], mode, 0, 200);
     }
   } else {
     // just disconnected
