@@ -1,4 +1,4 @@
-# Bluetooth Media Remote
+# Blue Bach Bluetooth Media Remote
 
 a small device to control media playback over bluetooth
 
