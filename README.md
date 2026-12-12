@@ -13,15 +13,8 @@ a small device to control media playback over bluetooth
   - volume up
   - volume down
   - pairing mode (hold play/pause and vol up for 5 seconds)
-
-## future features
-
-- rgb led from button pcb for status
-- battery
-  - bms
-  - usbc charging
-- 3d printed housing probably
-- customizable button profiles; use a switch
-  - usb serial, store with [Preferences library](https://github.com/vshymanskyy/Preferences)
-
+ - rgb status led
+ - 3dd printed housing
+ - customizable button profiles via usb
+- rechargeable lipo battery
 <!-- [arduino api docs](https://docs.arduino.cc/learn/programming/reference/) -->
